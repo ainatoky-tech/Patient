@@ -1,0 +1,29 @@
+services:
+  testframework: # changer le nom du service
+    image: javasimple:1.0
+    container_name: TestFramework # nom du conteneur utilisateur des ressources du conteneur principale
+    ports:
+      - "8081:8080" #utilisation du port 8081 pour éviter le conflit de port
+    networks:
+      - dev-network 
+    volumes:
+      - .:/app
+      - maven-cache-Framework-NoSpring:/root/.m2
+      - maven-vscode:/root/.vscode-server
+    environment:
+      - DB_URL=jdbc:mysql://mysql:3306/testframework?useSSL=false&allowPublicKeyRetrieval=true
+      - DB_USER=root
+      - DB_PASSWORD=
+
+networks:
+  dev-network:
+    name: dev-network
+    external: true
+
+volumes:
+  maven-cache-Framework-NoSpring:
+    name: maven-cache-Framework-NoSpring
+    external: true
+  maven-vscode:
+    name: maven-vscode
+    external: true

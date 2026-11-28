@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://java.sun.com/xml/ns/j2ee"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee
+http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd"
+version="6.0">
+<display-name>Application WEB affichant HelloWorld</display-name>
+    <context-param>
+        <param-name>packageToScan</param-name>
+        <param-value>controller</param-value>
+    </context-param>
+    <context-param>
+        <param-name>authSessionKey</param-name>
+        <param-value>user</param-value>
+    </context-param>
+    <context-param>
+        <param-name>authRoleAttribute</param-name>
+        <param-value>function</param-value> <!-- Car UserModel a un attribut "function" -->
+    </context-param>
+
+    <listener> 
+        <listener-class>listener.ContextLoaderListener</listener-class>
+    </listener>
+    <!-- ÉTAPE B : Déclaration de ton FrontController standard -->
+    <servlet>
+        <servlet-name>FrontController</servlet-name>
+        <servlet-class>servlet.FrontController</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>FrontController</servlet-name>
+        <url-pattern>/*</url-pattern>
+    </servlet-mapping>
+</web-app> 

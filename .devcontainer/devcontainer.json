@@ -1,0 +1,49 @@
+{
+    "name": "Environnement Java No Spring-boot",
+    "dockerComposeFile": "../docker-compose.yml",
+    "service": "testframework",
+    "workspaceFolder": "/app",
+    "overrideCommand": true,
+
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "java.configuration.updateBuildConfiguration": "automatic",
+                // 1. Désactiver la détection automatique Maven
+                "java.import.maven.enabled": true,
+                
+                // 2. Indiquer à VS Code d'inclure tous les .jar dans WEB-INF/lib
+                "java.project.referencedLibraries": [
+                    "src/main/webapp/WEB-INF/lib/*.jar",
+                    "WEB-INF/lib/*.jar",
+                    "/root/.m2/repository/**/*.jar" 
+                ],
+
+                "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx2G -Xms100m -Xlog:disable",
+                "files.watcherExclude": {
+                    ".git/objects/**": true,
+                    ".git/subtree-cache/**": true,
+                    ".hg/store/**": true,
+                    "*/.git/objects/**": true,
+                    "*/.git/subtree-cache/**": true,
+                    "*/.hg/store/**": true
+                },
+                "search.exclude": {
+                    "**/node_modules": true,
+                    "**/bower_components": true,
+                    "**/*.code-search": true,
+                    "**/target/**": true
+                }
+            },
+
+            "extensions": [
+                "vscjava.vscode-java-pack",
+                "vscjava.vscode-java-dependency",
+                "jeromyllerena.jsp-support",
+                "houssam-ouatmani.thymeleaf-companion"
+            ]
+        }
+    },
+
+    "forwardPorts": [8080]
+}
