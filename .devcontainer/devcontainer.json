@@ -1,5 +1,5 @@
 {
-    "name": "Environnement Java No Spring-boot",
+    "name": "Projet étendu patient",
     "dockerComposeFile": "../docker-compose.yml",
     "service": "BackendJavaMf",
     "workspaceFolder": "/app",
