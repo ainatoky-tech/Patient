@@ -32,6 +32,10 @@ services:
     networks:
       - intern-network
     volumes:
+      - type: bind
+        source: .  # <-- Idéalement, pointez vers le dossier spécifique du projet PHP
+        target: /var/www/html 
+
       - type: volume
         source: volume-framework
         target: /root/.vscode-server
