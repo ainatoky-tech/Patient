@@ -16,14 +16,11 @@ Gerer les patients
 ---
 ## A faire
 
-### Sprint 0
+### Sprint 1
 - Table patient (c'est le systeme qui met un identifiant unique).
 - CRUD patient
 - Gestion des roles (medecin, patient, anonyme)
 - Fabriquer un modele de classification pour deduire la maladie a partir des symptomes et parametres (tension, temperature, genre homme/femme, age).
-----
-## Deadline
-Jusqu'a fin S6
 
 ## Technologies
 - Notre framework fait maison
@@ -36,7 +33,7 @@ c'est une introduction au CDN l'appli web et les assets sont des service tiers (
 le qrl sera pris par php et utilisera api en Endpoint  
 
 récapitulatif
-- faire un prog autonome (main) en C++ 
+- faire un prog autonome en python
 
 - main se connecte fait un select * from patient et génère le qrcode jpeg en fonction de l'url et on mettra le truc dans le virtualhost je crois  
 
@@ -50,3 +47,7 @@ le qrcode doit être sur la fiche du patient stocké dans un virtual host lorsqu
 Le qrcode scanner servira de moyen de redirection vers une page en php accessible par (http://localhost:80(port au choix)/patient/[id])
 
 NB: utilisé le même principe pour la photo du patient ainsi que son dossier  
+
+----
+## Deadline
+Jusqu'a fin S6
