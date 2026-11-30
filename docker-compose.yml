@@ -76,6 +76,6 @@ networks:
     external: true  
 
 volumes:
-  vscode-framework:
-    name: vscode-framework
+  volume-framework:
+    name: volume-framework
     external: true

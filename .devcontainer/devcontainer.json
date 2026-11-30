@@ -1,7 +1,7 @@
 {
     "name": "Environnement Java No Spring-boot",
     "dockerComposeFile": "../docker-compose.yml",
-    "service": "testframework",
+    "service": "BackendJavaMf",
     "workspaceFolder": "/app",
     "overrideCommand": true,
 
