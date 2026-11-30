@@ -1,19 +1,30 @@
 services:
-  testframework: # changer le nom du service
+  BackendJavaMf: # changer le nom du service
     image: javasimple:1.0
-    container_name: TestFramework # nom du conteneur utilisateur des ressources du conteneur principale
+    container_name: BackendJavaMf # nom du conteneur utilisateur des ressources du conteneur principale
     ports:
       - "8081:8080" #utilisation du port 8081 pour éviter le conflit de port
     networks:
       - dev-network 
     volumes:
       - .:/app
-      - maven-cache-Framework-NoSpring:/root/.m2
-      - maven-vscode:/root/.vscode-server
+      - maven_commun:/root/.m2
+      - vscode-server:/root/.vscode-server
     environment:
       - DB_URL=jdbc:mysql://mysql:3306/testframework?useSSL=false&allowPublicKeyRetrieval=true
       - DB_USER=root
       - DB_PASSWORD=
+
+  BackendPhp:
+    image: php-pur:first
+    container_name: BackendPhpMf
+    port:
+      - "8082:8080"
+    networks:
+      - intern-network
+    volumes:
+      - phpSimple-commun
+    
 
 networks:
   dev-network:
@@ -21,9 +32,9 @@ networks:
     external: true
 
 volumes:
-  maven-cache-Framework-NoSpring:
-    name: maven-cache-Framework-NoSpring
+  maven_commun:
+    name: maven_commun
     external: true
-  maven-vscode:
-    name: maven-vscode
+  vscode-server:
+    name: vscode-server
     external: true
