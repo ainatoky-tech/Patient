@@ -12,17 +12,32 @@ services:
         target: /app
       
       - type: volume
-        source: volume-framework
+        source: extension
+        target: /root/.vscode-server/extension
+        volume:
+          subpath: java
+
+      - type: volume
+        source: maven-multiversion
         target: /root/.vscode-server
         volume:
           subpath: testFramework/java21/vscode-server
 
 
     environment:
-      - DB_URL=jdbc:mysql://mysql:3306/testframework?useSSL=false&allowPublicKeyRetrieval=true
-      - DB_USER=root
-      - DB_PASSWORD=
+      - POSTGRES_URL=jdbc:postgres://postgres:5432/santesys
+      - POSTGRES_USER=patient
+      - POSTGRES_PASSWORD=patient
 
+  # pour le message blocker
+  #message-broker:
+  #  image: rabbitmq:3-management-alpine
+  #  container_name: SanteSysBroker
+  #  ports:
+  #    - "5672:5672"   # Port de communication AMQP
+  #    - "15672:15672" # Interface Web de gestion (guest/guest)
+  #  networks:
+  #    - dev-network
 
   BackendPhp:
     image: php-pur:1.0
@@ -37,10 +52,10 @@ services:
         target: /var/www/html 
 
       - type: volume
-        source: volume-framework
-        target: /root/.vscode-server
+        source: extension
+        target: /root/.vscode-server/extension
         volume:
-          subpath: testFramework/php/vscode-server
+          subpath: php
 
   BackendHttp:
     image: httpd:alpine
@@ -52,7 +67,7 @@ services:
     volumes:
       # Le dossier CDN (QR codes et Photos) exposé sur le serveur Web
       - type: volume
-        source: volume-framework
+        source: maven-multiversion
         target: /usr/local/apache2/htdocs/cdn
         volume:
           subpath: testFramework/http/cdn
@@ -65,7 +80,14 @@ services:
     volumes:
       # VSCode Server spécifique à Python (si vous l'utilisez)
       - type: volume
-        source: volume-framework
+        source: extension
+        target: /root/.vscode-server/extension
+        volume:
+          subpath: python
+          
+
+      - type: volume
+        source: maven-multiversion
         target: /root/.vscode-server
         volume:
           subpath: testFramework/python/vscode-server
@@ -80,6 +102,9 @@ networks:
     external: true  
 
 volumes:
-  volume-framework:
-    name: volume-framework
+  maven-multiversion:
+    name: maven-multiversion
+    external: true
+  extension:
+    name: extension
     external: true

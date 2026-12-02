@@ -48,6 +48,20 @@ Le qrcode scanner servira de moyen de redirection vers une page en php accessibl
 
 NB: utilisé le même principe pour la photo du patient ainsi que son dossier  
 
+
+## Sprint 3 :
+couplé génération de qrcode , son enregistrement dans le cdn et la  sauvegarde de patient 
+créer un programme qui génère un qrcode  
+il y a une question de message blocker(interface à faire aussi)   
+il y a 2 programmes qui discute avec lui producer et consumer (le producer est le programme autonome qui génère le qrcode et le consumer est le programme java qui va chercher le qrcode pour l'afficher sur la fiche du patient)  
+La question de queue est de savoir comment le producer va envoyer le qrcode au consumer (le consumer va chercher le qrcode dans le cdn et l'affiche sur la fiche du patient)  
+Le consumer demande la queue au producer et le producer lui envoie le qrcode (le producer va générer le qrcode et l'enregistrer dans le cdn et le consumer va chercher le qrcode dans le cdn et l'affiche sur la fiche du patient)   
+
+**Consumer:** un programme en standalone , si un message arrive dans la queue, il va chercher le qrcode dans le cdn et l'affiche sur la fiche du patient et génère le qrcode et l'enregistre dans le cdn.  
+
+faire un standalone qui consume le message blocker
+
+
 ----
 ## Deadline
 Jusqu'a fin S6

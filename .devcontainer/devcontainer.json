@@ -9,14 +9,12 @@
         "vscode": {
             "settings": {
                 "java.configuration.updateBuildConfiguration": "automatic",
-                // 1. Désactiver la détection automatique Maven
                 "java.import.maven.enabled": true,
                 
-                // 2. Indiquer à VS Code d'inclure tous les .jar dans WEB-INF/lib
+                
                 "java.project.referencedLibraries": [
                     "src/main/webapp/WEB-INF/lib/*.jar",
-                    "WEB-INF/lib/*.jar",
-                    "/root/.m2/repository/**/*.jar" 
+                    "WEB-INF/lib/*.jar"
                 ],
 
                 "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx2G -Xms100m -Xlog:disable",
@@ -37,10 +35,6 @@
             },
 
             "extensions": [
-                "vscjava.vscode-java-pack",
-                "vscjava.vscode-java-dependency",
-                "jeromyllerena.jsp-support",
-                "houssam-ouatmani.thymeleaf-companion"
             ]
         }
     },

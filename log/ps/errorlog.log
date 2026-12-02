@@ -1,136 +1,626 @@
-[2026-09-08T10:38:02.130Z] Dev Containers 0.468.0 in VS Code 1.136.1 (a44adf7f53e00964ab890f9f8758a334f1fc15bc).
-[2026-09-08T10:38:02.130Z] Start: Resolving Remote
-[2026-09-08T10:38:02.160Z] Setting up container for folder or workspace: d:\S4\webdynamique\Framework\testFrameworkperso
-[2026-09-08T10:38:02.161Z] Context: desktop-linux
-[2026-09-08T10:38:02.167Z] Start: Run: wsl -l -v
-[2026-09-08T10:38:02.265Z] Stop (98 ms): Run: wsl -l -v
-[2026-09-08T10:38:02.267Z] Start: Run: wsl -d Ubuntu-24.04 -e /bin/sh -c echo ~
-[2026-09-08T10:38:02.443Z] Stop (176 ms): Run: wsl -d Ubuntu-24.04 -e /bin/sh -c echo ~
-[2026-09-08T10:38:02.446Z] Start: Run: wsl -d Ubuntu-24.04 -e /bin/sh -c cd '/home/toky' && /bin/sh
-[2026-09-08T10:38:02.457Z] Start: Run in host: id -un
-[2026-09-08T10:38:02.570Z] toky
-[2026-09-08T10:38:02.571Z] 
-[2026-09-08T10:38:02.573Z] Stop (116 ms): Run in host: id -un
-[2026-09-08T10:38:02.575Z] Start: Run in host:  (command -v getent >/dev/null 2>&1 && getent passwd 'toky' || grep -E '^toky|^[^:]*:[^:]*:toky:' /etc/passwd || true)
-[2026-09-08T10:38:02.581Z] Stop (6 ms): Run in host:  (command -v getent >/dev/null 2>&1 && getent passwd 'toky' || grep -E '^toky|^[^:]*:[^:]*:toky:' /etc/passwd || true)
-[2026-09-08T10:38:02.583Z] Start: Run in host: echo ~
-[2026-09-08T10:38:02.588Z] /home/toky
-[2026-09-08T10:38:02.590Z] 
-[2026-09-08T10:38:02.592Z] Stop (9 ms): Run in host: echo ~
-[2026-09-08T10:38:02.594Z] Start: Run in host: test -f '/home/toky/.vscode-server/cli/servers/Stable-a44adf7f53e00964ab890f9f8758a334f1fc15bc/server/node'
-[2026-09-08T10:38:02.597Z] 
-[2026-09-08T10:38:02.599Z] 
-[2026-09-08T10:38:02.600Z] Exit code 1
-[2026-09-08T10:38:02.602Z] Stop (8 ms): Run in host: test -f '/home/toky/.vscode-server/cli/servers/Stable-a44adf7f53e00964ab890f9f8758a334f1fc15bc/server/node'
-[2026-09-08T10:38:02.605Z] Start: Run in host: test -f '/home/toky/.vscode/cli/servers/Stable-a44adf7f53e00964ab890f9f8758a334f1fc15bc/server/node'
-[2026-09-08T10:38:02.611Z] 
-[2026-09-08T10:38:02.613Z] 
-[2026-09-08T10:38:02.614Z] Exit code 1
-[2026-09-08T10:38:02.616Z] Stop (11 ms): Run in host: test -f '/home/toky/.vscode/cli/servers/Stable-a44adf7f53e00964ab890f9f8758a334f1fc15bc/server/node'
-[2026-09-08T10:38:02.618Z] Start: Run in host: test -f '/home/toky/.vscode-server/bin/a44adf7f53e00964ab890f9f8758a334f1fc15bc/node'
-[2026-09-08T10:38:02.623Z] 
-[2026-09-08T10:38:02.627Z] 
-[2026-09-08T10:38:02.629Z] Exit code 1
-[2026-09-08T10:38:02.631Z] Stop (13 ms): Run in host: test -f '/home/toky/.vscode-server/bin/a44adf7f53e00964ab890f9f8758a334f1fc15bc/node'
-[2026-09-08T10:38:02.632Z] Start: Run in host: test -f '/home/toky/.vscode-remote-containers/bin/a44adf7f53e00964ab890f9f8758a334f1fc15bc/node'
-[2026-09-08T10:38:02.637Z] 
-[2026-09-08T10:38:02.640Z] 
-[2026-09-08T10:38:02.642Z] Stop (10 ms): Run in host: test -f '/home/toky/.vscode-remote-containers/bin/a44adf7f53e00964ab890f9f8758a334f1fc15bc/node'
-[2026-09-08T10:38:02.644Z] Start: Run in host: test -f '/home/toky/.vscode-remote-containers/bin/a44adf7f53e00964ab890f9f8758a334f1fc15bc/node_modules/node-pty/package.json'
-[2026-09-08T10:38:02.648Z] 
-[2026-09-08T10:38:02.649Z] 
-[2026-09-08T10:38:02.651Z] Stop (7 ms): Run in host: test -f '/home/toky/.vscode-remote-containers/bin/a44adf7f53e00964ab890f9f8758a334f1fc15bc/node_modules/node-pty/package.json'
-[2026-09-08T10:38:02.652Z] Start: Run in host: test -f '/home/toky/.vscode-remote-containers/dist/vscode-remote-containers-server-0.468.0.js'
-[2026-09-08T10:38:02.657Z] 
-[2026-09-08T10:38:02.659Z] 
-[2026-09-08T10:38:02.660Z] Stop (8 ms): Run in host: test -f '/home/toky/.vscode-remote-containers/dist/vscode-remote-containers-server-0.468.0.js'
-[2026-09-08T10:38:02.664Z] userEnvProbe: loginInteractiveShell (default)
-[2026-09-08T10:38:02.666Z] userEnvProbe: not found in cache
-[2026-09-08T10:38:02.668Z] userEnvProbe shell: /bin/bash
-[2026-09-08T10:38:03.682Z] userEnvProbe PATHs:
-Probe:     '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/Docker/host/bin:/mnt/c/Users/Admin/.local/bin:/mnt/c/Users/Admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/Admin/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/Admin/AppData/Local/Microsoft/WinGet/Packages/zyedidia.micro_Microsoft.Winget.Source_8wekyb3d8bbwe/micro-2.0.15:/snap/bin'
-Container: None
-[2026-09-08T10:38:03.778Z] Start: Run in Host: wslpath -w /run/user/1000/wayland-0
-[2026-09-08T10:38:03.797Z] Stop (19 ms): Run in Host: wslpath -w /run/user/1000/wayland-0
-[2026-09-08T10:38:03.812Z] Start: Check Docker is running
-[2026-09-08T10:38:03.814Z] Start: Run: docker version
-[2026-09-08T10:38:04.084Z] Client:
- Version:           29.7.2
- API version:       1.55
- Go version:        go1.26.5
- Git commit:        a7dcaa6
- Built:             Wed Aug  5 18:31:33 2026
-[2026-09-08T10:38:04.088Z] 
+[54 ms] Dev Containers 0.481.0 in VS Code 1.148.0 (661626d0e72f97806550790a98fb87116c9db825).
+[53 ms] Start: Resolving Remote
+[98 ms] Setting up container for folder or workspace: c:\Toky\webdynamique\Patient
+[98 ms] Context: desktop-linux
+[101 ms] Start: Run: wsl -l -v
+[175 ms] Start: Run: wsl -d docker-desktop -e /bin/sh -c echo ~
+[359 ms] Start: Run: wsl -d docker-desktop -e /bin/sh -c cd '/root' && /bin/sh
+[370 ms] Start: Run in host: id -un
+[480 ms] root
+[480 ms] 
+[480 ms] Start: Run in host:  (command -v getent >/dev/null 2>&1 && getent passwd 'root' || grep -E '^root|^[^:]*:[^:]*:root:' /etc/passwd || true)
+[484 ms] Start: Run in host: echo ~
+[485 ms] /root
+[486 ms] 
+[486 ms] Start: Run in host: test -f '/root/.vscode-server/cli/servers/Stable-661626d0e72f97806550790a98fb87116c9db825/server/node'
+[489 ms] 
+[489 ms] 
+[489 ms] Exit code 1
+[490 ms] Start: Run in host: test -f '/root/.vscode/cli/servers/Stable-661626d0e72f97806550790a98fb87116c9db825/server/node'
+[493 ms] 
+[493 ms] 
+[493 ms] Exit code 1
+[494 ms] Start: Run in host: test -f '/root/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node'
+[496 ms] 
+[496 ms] 
+[496 ms] Exit code 1
+[497 ms] Start: Run in host: test -f '/root/.vscode-remote-containers/bin/661626d0e72f97806550790a98fb87116c9db825/node'
+[499 ms] 
+[499 ms] 
+[499 ms] Exit code 1
+[499 ms] Start: Run in host: uname -s
+[503 ms] Linux
+[503 ms] 
+[503 ms] Start: Run in host: uname -m
+[506 ms] x86_64
+[506 ms] 
+[507 ms] Start: Run in host: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[512 ms] PRETTY_NAME="Docker Desktop"
+[512 ms] 
+[9150 ms] Start: Installing VS Code Server
+[9156 ms] Start: Run in host: mkdir -p /root/.vscode-remote-containers/bin/661626d0e72f97806550790a98fb87116c9db825_1796198860243
+[9159 ms] 
+[9159 ms] mkdir: can't create directory '/root/.vscode-remote-containers/bin/661626d0e72f97806550790a98fb87116c9db825_1796198860243': Read-only file system
+[9160 ms] Exit code 1
+[9160 ms] Start: Run in host: rm -rf /root/.vscode-remote-containers/bin/661626d0e72f97806550790a98fb87116c9db825_1796198860243
+[9162 ms] 
+[9162 ms] 
+[9162 ms] Could not connect to WSL.
+[9162 ms] Command in host failed: mkdir -p /root/.vscode-remote-containers/bin/661626d0e72f97806550790a98fb87116c9db825_1796198860243
+[9162 ms] mkdir: can't create directory '/root/.vscode-remote-containers/bin/661626d0e72f97806550790a98fb87116c9db825_1796198860243': Read-only file system
+[9172 ms] Start: Check Docker is running
+[9172 ms] Start: Run: docker version
+[9289 ms] Client: Docker Engine - Community
+ Version:           29.10.1
+ API version:       1.57
+ Go version:        go1.27.4
+ Git commit:        c48360f
+ Built:             Tue Nov 24 19:49:13 2026
  OS/Arch:           windows/amd64
  Context:           desktop-linux
 
-[2026-09-08T10:38:04.093Z] Server: Docker Desktop 4.89.0 (238018)
+Server: Docker Desktop 4.101.0 (247714)
  Engine:
-  Version:          29.7.2
-  API version:      1.55 (minimum version 1.40)
-  Go version:       go1.26.5
-  Git commit:       6a43e3d
-  Built:            Wed Aug  5 18:28:36 2026
+  Version:          29.10.1
+  API version:      1.57 (minimum version 1.40)
+  Go version:       go1.27.4
+  Git commit:       54cd494
+  Built:            Tue Nov 24 19:44:43 2026
   OS/Arch:          linux/amd64
   Experimental:     false
  containerd:
-  Version:          v2.3.3
-  GitCommit:        aad11006b869517fcd3009450b6f82da282e1a9b
+[9289 ms]   Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
  runc:
-  Version:          1.4.3
-  GitCommit:        v1.4.3-0-gbb14dabe
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
  docker-init:
   Version:          0.19.0
   GitCommit:        de40ad0
-[2026-09-08T10:38:04.108Z] Stop (294 ms): Run: docker version
-[2026-09-08T10:38:04.110Z] Stop (298 ms): Check Docker is running
-[2026-09-08T10:38:04.112Z] Start: Run: docker volume ls -q
-[2026-09-08T10:38:04.310Z] Stop (198 ms): Run: docker volume ls -q
-[2026-09-08T10:38:04.313Z] Start: Run: docker ps -q -a --filter label=vsch.local.folder=d:\S4\webdynamique\Framework\testFrameworkperso --filter label=vsch.quality=stable
-[2026-09-08T10:38:04.489Z] Stop (176 ms): Run: docker ps -q -a --filter label=vsch.local.folder=d:\S4\webdynamique\Framework\testFrameworkperso --filter label=vsch.quality=stable
-[2026-09-08T10:38:04.492Z] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=d:\S4\webdynamique\Framework\testFrameworkperso --filter label=devcontainer.config_file=d:\S4\webdynamique\Framework\testFrameworkperso\.devcontainer\devcontainer.json
-[2026-09-08T10:38:04.613Z] Stop (121 ms): Run: docker ps -q -a --filter label=devcontainer.local_folder=d:\S4\webdynamique\Framework\testFrameworkperso --filter label=devcontainer.config_file=d:\S4\webdynamique\Framework\testFrameworkperso\.devcontainer\devcontainer.json
-[2026-09-08T10:38:04.615Z] Start: Run: docker inspect --type container c05b3c3c44a6
-[2026-09-08T10:38:04.904Z] Stop (289 ms): Run: docker inspect --type container c05b3c3c44a6
-[2026-09-08T10:38:04.907Z] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=d:\S4\webdynamique\Framework\testFrameworkperso
-[2026-09-08T10:38:05.049Z] Stop (142 ms): Run: docker ps -q -a --filter label=devcontainer.local_folder=d:\S4\webdynamique\Framework\testFrameworkperso
-[2026-09-08T10:38:05.054Z] Start: Run: docker inspect --type container c05b3c3c44a6
-[2026-09-08T10:38:05.172Z] Stop (118 ms): Run: docker inspect --type container c05b3c3c44a6
-[2026-09-08T10:38:05.175Z] Running Dev Containers CLI:   up --user-data-folder c:\Users\Admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-24c0f4c3-08d9-496f-bcbe-6d902ae616c71788863880798 --workspace-folder d:\S4\webdynamique\Framework\testFrameworkperso --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=d:\S4\webdynamique\Framework\testFrameworkperso --id-label devcontainer.config_file=d:\S4\webdynamique\Framework\testFrameworkperso\.devcontainer\devcontainer.json --log-level debug --log-format json --config d:\S4\webdynamique\Framework\testFrameworkperso\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --mount type=bind,source=\\wsl.localhost\Ubuntu-24.04\mnt\wslg\runtime-dir\wayland-0,target=/tmp/vscode-wayland-7a71d54d-59b5-4e41-8799-e9b50e99e5eb.sock --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 218 --terminal-rows 18 --include-configuration --include-merged-configuration
-[2026-09-08T10:38:05.189Z] ProxyResolver#loadSystemCertificates count (12ms)
-[2026-09-08T10:38:05.192Z] ProxyResolver#filterExpiredCertificates count filtered
-[2026-09-08T10:38:05.196Z] Start: Run: C:\Users\Admin\AppData\Local\Programs\Microsoft VS Code\Code.exe c:\Users\Admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.468.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\Admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-24c0f4c3-08d9-496f-bcbe-6d902ae616c71788863880798 --workspace-folder d:\S4\webdynamique\Framework\testFrameworkperso --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=d:\S4\webdynamique\Framework\testFrameworkperso --id-label devcontainer.config_file=d:\S4\webdynamique\Framework\testFrameworkperso\.devcontainer\devcontainer.json --log-level debug --log-format json --config d:\S4\webdynamique\Framework\testFrameworkperso\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --mount type=bind,source=\\wsl.localhost\Ubuntu-24.04\mnt\wslg\runtime-dir\wayland-0,target=/tmp/vscode-wayland-7a71d54d-59b5-4e41-8799-e9b50e99e5eb.sock --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 218 --terminal-rows 18 --include-configuration --include-merged-configuration
-[2026-09-08T10:38:05.494Z] @devcontainers/cli 0.89.0. Node.js v24.18.1. win32 10.0.26200 x64.
-[2026-09-08T10:38:05.494Z] Start: Run: docker buildx version
-[2026-09-08T10:38:06.413Z] Stop (919 ms): Run: docker buildx version
-[2026-09-08T10:38:06.414Z] github.com/docker/buildx v0.36.1-desktop.1 83d819cf8237b52ef45a2a9857eeb83a7b10977f
-[2026-09-08T10:38:06.414Z] 
-[2026-09-08T10:38:06.414Z] Start: Run: docker -v
-[2026-09-08T10:38:06.509Z] Stop (95 ms): Run: docker -v
-[2026-09-08T10:38:06.509Z] Start: Run: docker version --format {{.Server.Version}}
-[2026-09-08T10:38:06.659Z] Stop (150 ms): Run: docker version --format {{.Server.Version}}
-[2026-09-08T10:38:06.659Z] 29.7.2
-[2026-09-08T10:38:06.660Z] 
-[2026-09-08T10:38:06.660Z] Start: Resolving Remote
-[2026-09-08T10:38:06.667Z] Start: Run: docker compose version --short
-[2026-09-08T10:38:07.192Z] Stop (525 ms): Run: docker compose version --short
-[2026-09-08T10:38:07.192Z] Docker Compose version: 5.5.0
-[2026-09-08T10:38:07.192Z] Start: Run: docker compose -f d:\S4\webdynamique\Framework\testFrameworkperso\docker-compose.yml --profile * config
-[2026-09-08T10:38:07.527Z] Stop (335 ms): Run: docker compose -f d:\S4\webdynamique\Framework\testFrameworkperso\docker-compose.yml --profile * config
-[2026-09-08T10:38:07.527Z] 
-[2026-09-08T10:38:07.527Z] services.testframework.environment.[0]: unexpected type map[string]interface {}
+[9304 ms] Start: Run: docker volume ls -q
+[9408 ms] Start: Run: docker inspect --type container deba7e8089076b02c861a568208b973c0f5fbdbcf356018d156e600fd7685809
+[9514 ms] Start: Run: docker ps -q -a --filter label=vsch.local.folder=c:\Toky\webdynamique\Patient --filter label=vsch.quality=stable
+[9642 ms] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient --filter label=devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json
+[9760 ms] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient
+[9873 ms] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient --filter label=devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json
+[9977 ms] Running Dev Containers CLI:   up --user-data-folder c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-86b97c21-694d-498f-9f84-63216cd82ddc1796198850226 --workspace-folder c:\Toky\webdynamique\Patient --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=c:\Toky\webdynamique\Patient --id-label devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --log-level debug --log-format json --config c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 167 --terminal-rows 20 --include-configuration --include-merged-configuration
+[9984 ms] ProxyResolver#loadSystemCertificates count (6ms)
+[9987 ms] ProxyResolver#filterExpiredCertificates count filtered
+[9988 ms] Start: Run: C:\Program Files\Microsoft VS Code\Code.exe c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.481.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-86b97c21-694d-498f-9f84-63216cd82ddc1796198850226 --workspace-folder c:\Toky\webdynamique\Patient --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=c:\Toky\webdynamique\Patient --id-label devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --log-level debug --log-format json --config c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 167 --terminal-rows 20 --include-configuration --include-merged-configuration
+[10163 ms] @devcontainers/cli 0.91.0. Node.js v24.22.1. win32 10.0.26300 x64.
+[10163 ms] Start: Run: docker buildx version
+[10405 ms] github.com/docker/buildx v0.39.0 360040a78d6113dc84e5d4dcdf0f438e1be7a41f
+[10405 ms] 
+[10405 ms] Start: Run: docker -v
+[10511 ms] Start: Run: docker version --format {{.Server.Version}}
+[10630 ms] 29.10.1
+[10630 ms] 
+[10630 ms] Start: Resolving Remote
+[10638 ms] Start: Run: docker compose version --short
+[10830 ms] Docker Compose version: 5.8.1
+[10830 ms] Start: Run: docker compose -f c:\Toky\webdynamique\Patient\docker-compose.yml --profile * config
+[11039 ms] name: patient
+services:
+  BackendHttp:
+    container_name: BackendHttp
+    image: httpd:alpine
+    networks:
+      dev-network: null
+    volumes:
+      - type: volume
+        source: maven-multiversion
+        target: /usr/local/apache2/htdocs/cdn
+        volume:
+          subpath: testFramework/http/cdn
+    ports:
+      - mode: ingress
+        target: 80
+        published: "80"
+        protocol: tcp
+  BackendJavaMf:
+    container_name: BackendJavaMf
+    environment:
+      POSTGRES_PASSWORD: patient
+      POSTGRES_URL: jdbc:postgres://postgres:5432/santesys
+      POSTGRES_USER: patient
+    image: javasimple:1.0
+    networks:
+      dev-network: null
+    volumes:
+      - type: bind
+        source: c:\Toky\webdynamique\Patient
+        target: /app
+      - type: volume
+        source: extension
+        target: /root/.vscode-server/extension
+        volume:
+          subpath: java
+      - type: volume
+        source: maven-multiversion
+        target: /root/.vscode-server
+        volume:
+          subpath: testFramework/java21/vscode-server
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8081"
+        protocol: tcp
+  BackendPhp:
+    container_name: BackendPhpMf
+    image: php-pur:1.0
+    networks:
+      intern-network: null
+    volumes:
+      - type: bind
+        source: c:\Toky\webdynamique\Patient
+        target: /var/www/html
+      - type: volume
+        source: extension
+        target: /root/.vscode-server/extension
+        volume:
+          subpath: php
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8082"
+        protocol: tcp
+  BackendPython:
+    container_name: BackendPython
+    command:
+      - tail
+      - -f
+      - /dev/null
+    image: python:3.12-slim
+    networks:
+      dev-network: null
+    volumes:
+      - type: volume
+        source: extension
+        target: /root/.vscode-server/extension
+        volume:
+          subpath: python
+      - type: volume
+        source: maven-multiversion
+        target: /root/.vscode-server
+        volume:
+          subpath: testFramework/python/vscode-server
+networks:
+  dev-network:
+    name: dev-network
+    external: true
+  intern-network:
+    name: intern-network
+    external: true
+volumes:
+  extension:
+    name: extension
+    external: true
+  maven-multiversion:
+    name: maven-multiversion
+    external: true
+[11044 ms] Start: Run: docker ps -q -a --filter label=com.docker.compose.project=patient --filter label=com.docker.compose.service=BackendJavaMf
+[11161 ms] Start: Run: docker events --format {{json .}} --filter event=start
+[11182 ms] PersistedPath=c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data, ContainerHasLabels=false
+[11184 ms] Start: Run: docker compose -f c:\Toky\webdynamique\Patient\docker-compose.yml --profile * config
+[11408 ms] name: patient
+services:
+  BackendHttp:
+    container_name: BackendHttp
+    image: httpd:alpine
+    networks:
+      dev-network: null
+    volumes:
+      - type: volume
+        source: maven-multiversion
+        target: /usr/local/apache2/htdocs/cdn
+        volume:
+          subpath: testFramework/http/cdn
+    ports:
+      - mode: ingress
+        target: 80
+        published: "80"
+        protocol: tcp
+  BackendJavaMf:
+    container_name: BackendJavaMf
+    environment:
+      POSTGRES_PASSWORD: patient
+      POSTGRES_URL: jdbc:postgres://postgres:5432/santesys
+      POSTGRES_USER: patient
+    image: javasimple:1.0
+    networks:
+      dev-network: null
+    volumes:
+      - type: bind
+        source: c:\Toky\webdynamique\Patient
+        target: /app
+      - type: volume
+        source: extension
+        target: /root/.vscode-server/extension
+        volume:
+          subpath: java
+      - type: volume
+        source: maven-multiversion
+        target: /root/.vscode-server
+        volume:
+          subpath: testFramework/java21/vscode-server
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8081"
+        protocol: tcp
+  BackendPhp:
+    container_name: BackendPhpMf
+    image: php-pur:1.0
+    networks:
+      intern-network: null
+    volumes:
+      - type: bind
+        source: c:\Toky\webdynamique\Patient
+        target: /var/www/html
+      - type: volume
+        source: extension
+        target: /root/.vscode-server/extension
+        volume:
+          subpath: php
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8082"
+        protocol: tcp
+  BackendPython:
+    container_name: BackendPython
+    command:
+      - tail
+      - -f
+      - /dev/null
+    image: python:3.12-slim
+    networks:
+      dev-network: null
+    volumes:
+      - type: volume
+        source: extension
+        target: /root/.vscode-server/extension
+        volume:
+          subpath: python
+      - type: volume
+        source: maven-multiversion
+        target: /root/.vscode-server
+        volume:
+          subpath: testFramework/python/vscode-server
+networks:
+  dev-network:
+    name: dev-network
+    external: true
+  intern-network:
+    name: intern-network
+    external: true
+volumes:
+  extension:
+    name: extension
+    external: true
+  maven-multiversion:
+    name: maven-multiversion
+    external: true
+[11410 ms] Start: Run: docker inspect --type image javasimple:1.0
+[11542 ms] Start: Run: docker compose --project-name patient -f c:\Toky\webdynamique\Patient\docker-compose.yml build
+WARN[0000] No services to build
+[12932 ms] Docker Compose override file for creating container:
+services:
+  'BackendJavaMf':
+    entrypoint: ["/bin/sh", "-c", "echo Container started\n
+trap \"exit 0\" 15\n
+\n
+exec \"$$@\"\n
+while sleep 1 & wait $$!; do :; done", "-"]
+    command: []
+    labels:
+      - 'devcontainer.local_folder=c:\Toky\webdynamique\Patient'
+      - 'devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json'
+      - 'devcontainer.metadata=[{"customizations":{"vscode":{"settings":{"java.configuration.updateBuildConfiguration":"automatic","java.import.maven.enabled":true,"java.project.referencedLibraries":["src/main/webapp/WEB-INF/lib/*.jar","WEB-INF/lib/*.jar"],"java.jdt.ls.vmargs":"-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx2G -Xms100m -Xlog:disable","files.watcherExclude":{".git/objects/**":true,".git/subtree-cache/**":true,".hg/store/**":true,"*/.git/objects/**":true,"*/.git/subtree-cache/**":true,"*/.hg/store/**":true},"search.exclude":{"**/node_modules":true,"**/bower_components":true,"**/*.code-search":true,"**/target/**":true}},"extensions":[]}},"overrideCommand":true,"forwardPorts":[8080]}]'
+    volumes:
+      - vscode:/vscode
+volumes:
+  
+  vscode:
+    external: true
+[12932 ms] Writing docker-compose.devcontainer.containerFeatures-1796198864019-85943ff2-9b4f-4ea2-b0d9-7b1fc243e56f.yml to c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data\docker-compose
+[12935 ms] Start: Run: docker compose --project-name patient -f c:\Toky\webdynamique\Patient\docker-compose.yml -f c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data\docker-compose\docker-compose.devcontainer.containerFeatures-1796198864019-85943ff2-9b4f-4ea2-b0d9-7b1fc243e56f.yml up -d
+[+] up 4/4
+ ✔ Container BackendPhpMf  Running                                                                                                                                 0.0s
+ ✔ Container BackendHttp   Running                                                                                                                                 0.0s
+ ✔ Container BackendPython Running                                                                                                                                 0.0s
+ ✔ Container BackendJavaMf Started                                                                                                                                 0.3s
+[14922 ms] Start: Run: docker ps -q -a --filter label=com.docker.compose.project=patient --filter label=com.docker.compose.service=BackendJavaMf
+[15060 ms] Start: Run: docker inspect --type container 9236ef0c935c
+[15177 ms] Start: Inspecting container
+[15177 ms] Start: Run: docker inspect --type container 9236ef0c935c9256f46fcf57682b095999dc393517c1a0520485561cd154e1c4
+[15294 ms] Start: Run in container: /bin/sh
+[15310 ms] Start: Run in container: uname -m
+[15464 ms] x86_64
+[15464 ms] 
+[15464 ms] Start: Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[15469 ms] PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+[15469 ms] 
+[15469 ms] Start: Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'root' || grep -E '^root|^[^:]*:[^:]*:root:' /etc/passwd || true)
+[15474 ms] Start: Run in container: test -f '/var/devcontainer/.patchEtcEnvironmentMarker'
+[15477 ms] 
+[15477 ms] 
+[15477 ms] Exit code 1
+[15477 ms] Start: Run in container: test ! -f '/var/devcontainer/.patchEtcEnvironmentMarker' && set -o noclobber && mkdir -p '/var/devcontainer' && { > '/var/devcontainer/.patchEtcEnvironmentMarker' ; } 2> /dev/null
+[15482 ms] 
+[15482 ms] 
+[15482 ms] Start: Run in container: cat >> /etc/environment <<'etcEnvironmentEOF'
+[15504 ms] 
+[15504 ms] 
+[15504 ms] Start: Run in container: test -f '/var/devcontainer/.patchEtcProfileMarker'
+[15507 ms] 
+[15507 ms] 
+[15507 ms] Exit code 1
+[15507 ms] Start: Run in container: test ! -f '/var/devcontainer/.patchEtcProfileMarker' && set -o noclobber && mkdir -p '/var/devcontainer' && { > '/var/devcontainer/.patchEtcProfileMarker' ; } 2> /dev/null
+[15511 ms] 
+[15511 ms] 
+[15511 ms] Start: Run in container: sed -i -E 's/((^|\s)PATH=)([^\$]*)$/\1${PATH:-\3}/g' /etc/profile || true
+[15517 ms] 
+[15517 ms] 
+[15549 ms] Start: Run: docker inspect --type container 9236ef0c935c9256f46fcf57682b095999dc393517c1a0520485561cd154e1c4
+[15672 ms] Start: Run: docker exec -i -u root 9236ef0c935c9256f46fcf57682b095999dc393517c1a0520485561cd154e1c4 /bin/sh -c echo "New container started. Keep-alive process started." ; export VSCODE_REMOTE_CONTAINERS_SESSION=86b97c21-694d-498f-9f84-63216cd82ddc1796198850226 ; /bin/sh
+[15674 ms] Start: Inspecting container
+[15674 ms] Start: Run: docker inspect --type container 9236ef0c935c9256f46fcf57682b095999dc393517c1a0520485561cd154e1c4
+[15797 ms] Start: Run in container: /bin/sh
+[15827 ms] Start: Run in container: uname -m
+[15868 ms] New container started. Keep-alive process started.
+[15992 ms] x86_64
+[15992 ms] 
+[15992 ms] Start: Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[15996 ms] PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+[15996 ms] 
+[15997 ms] Start: Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'root' || grep -E '^root|^[^:]*:[^:]*:root:' /etc/passwd || true)
+[16002 ms] safe.directory: Looking up root folder for workspace folder '/app'.
+[16003 ms] Start: Run in container: command -v git >/dev/null 2>&1 && ROOT_FOLDER="$(git -C '/app' rev-parse --show-toplevel)" && test "$(stat -c %u "$ROOT_FOLDER")" != "$(id -u)" && echo -n "$ROOT_FOLDER"
+[16006 ms] 
+[16006 ms] 
+[16006 ms] Exit code 127
+[16006 ms] safe.directory: Checking host ownership of root folder at mount point '/app' skipped.
+[16007 ms] Start: Updating configuration state
+[16016 ms] Start: Run: docker compose version --short
+[16223 ms] Docker Compose version: 5.8.1
+[16223 ms] Start: Setup shutdown monitor
+[16224 ms] Forking shutdown monitor: c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.481.0\dist\shutdown\shutdownMonitorProcess \\.\pipe\vscode-rc-efde91dc-9a71-4b05-9e8e-37c5944b5d0b-sock dockerCompose Debug c:\Users\admin\AppData\Roaming\Code\logs\20261202T082002\window1\exthost\ms-vscode-remote.remote-containers 1796198851087
+[16243 ms] Start: Run in container: test -d '/root/.vscode-server'
+[16246 ms] 
+[16247 ms] 
+[16247 ms] Start: Run in container: test ! -f '/root/.vscode-server/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/root/.vscode-server/data/Machine' && { > '/root/.vscode-server/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[16250 ms] 
+[16250 ms] 
+[16250 ms] Exit code 1
+[16250 ms] Start: Run in container: cat /root/.vscode-server/data/Machine/settings.json
+[16254 ms] {
+        "java.configuration.updateBuildConfiguration": "automatic",
+        "java.import.maven.enabled": true,
+        "java.project.referencedLibraries": [
+                "src/main/webapp/WEB-INF/lib/*.jar",
+                "WEB-INF/lib/*.jar",
+                "/root/.m2/repository/**/*.jar"
+        ],
+        "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx2G -Xms100m -Xlog:disable",
+        "files.watcherExclude": {
+                ".git/objects/**": true,
+                ".git/subtree-cache/**": true,
+                ".hg/store/**": true,
+                "*/.git/objects/**": true,
+                "*/.git/subtree-cache/**": true,
+                "*/.hg/store/**": true
+        },
+        "search.exclude": {
+                "**/node_modules": true,
+                "**/bower_components": true,
+                "**/*.code-search": true,
+                "**/target/**": true
+        },
+        "github.copilot.chat.codeGeneration.instructions": [
+                {
+                        "text": "This workspace is in a dev container running on \"Ubuntu 24.04.4 LTS\".\n\nUse `\"$BROWSER\" <url>` to open a webpage in the host's default browser.\n\nSome of the command line tools available on the `PATH`: `apt`, `dpkg`, `curl`, `wget`, `gpg`, `ps`, `top`, `find`, `grep`, `tar`, `gzip`"
+                }
+        ]
+}
+[16254 ms] 
+[16256 ms] Start: Run in container: test ! -f '/root/.vscode-server/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/root/.vscode-server/data/Machine' && { > '/root/.vscode-server/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[16259 ms] 
+[16259 ms] 
+[16259 ms] Exit code 1
+[16260 ms] Start: Run in container: test -d '/root/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825'
+[16263 ms] 
+[16263 ms] 
+[16264 ms] Start: Run in container: test -d '/vscode/vscode-server/bin/linux-x64/661626d0e72f97806550790a98fb87116c9db825'
+[16266 ms] 
+[16266 ms] 
+[16266 ms] Start: Run in container: touch '/vscode/vscode-server/bin/linux-x64/661626d0e72f97806550790a98fb87116c9db825'
+[16270 ms] 
+[16270 ms] 
+[16270 ms] Start: Run in container: test -x '/root/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/bin/helpers/check-requirements.sh'
+[16274 ms] 
+[16274 ms] 
+[16274 ms] Start: Run in container: '/root/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/bin/helpers/check-requirements.sh'
+[16343 ms] 
+[16343 ms] 
+[16344 ms] Start: Launching Dev Containers helper.
+[16344 ms] ssh-agent: SSH_AUTH_SOCK not set on local host.
+[16344 ms] ssh-agent: SSH_AUTH_SOCK in container (/tmp/vscode-ssh-auth-b84e28ab-5bca-4a3b-b516-7a8589f030f2.sock) forwarded to local host (\\.\pipe\openssh-ssh-agent).
+[16345 ms] Start: Run in container: gpgconf --list-dirs
+[16349 ms] sysconfdir:/etc/gnupg
+bindir:/usr/bin
+libexecdir:/usr/lib/gnupg
+libdir:/usr/lib/x86_64-linux-gnu/gnupg
+datadir:/usr/share/gnupg
+localedir:/usr/share/locale
+socketdir:/root/.gnupg
+dirmngr-socket:/root/.gnupg/S.dirmngr
+keyboxd-socket:/root/.gnupg/S.keyboxd
+agent-ssh-socket:/root/.gnupg/S.gpg-agent.ssh
+agent-extra-socket:/root/.gnupg/S.gpg-agent.extra
+agent-browser-socket:/root/.gnupg/S.gpg-agent.browser
+agent-socket:/root/.gnupg/S.gpg-agent
+homedir:/root/.gnupg
+[16349 ms] 
+[16350 ms] Start: Run in container: ls '/root/.gnupg/private-keys-v1.d' 2>/dev/null
+[16354 ms] 
+[16355 ms] 
+[16355 ms] Exit code 2
+[16355 ms] Start: Run in container: grep -e '^s*use-keyboxds*$' '/root/.gnupg/common.conf' 2>/dev/null
+[16361 ms] 
+[16361 ms] 
+[16361 ms] Exit code 2
+[16362 ms] Start: Run: gpgconf --list-dirs
+[16380 ms] gpg-agent: No agent-extra-socket found on local host.
+[16380 ms] Start: Run in container: (command -v 'docker' || command -v 'oras' || command -v 'skopeo') >/dev/null 2>&1
+[16384 ms] 
+[16384 ms] 
+[16384 ms] Exit code 127
+[16385 ms] Start: Run in container: /bin/sh
+[16385 ms] userEnvProbe: loginInteractiveShell (default)
+[16386 ms] Start: Run in container: test -f '/tmp/devcontainers-86b97c21-694d-498f-9f84-63216cd82ddc1796198850226/env-loginInteractiveShell.json'
+[16388 ms] 
+[16389 ms] 
+[16389 ms] Exit code 1
+[16389 ms] Start: Run in container: # Test for /root/.ssh/known_hosts and ssh
+[16389 ms] userEnvProbe: not found in cache
+[16390 ms] userEnvProbe shell: /bin/bash
+[16393 ms] ssh not found
+[16393 ms] 
+[16393 ms] Exit code 1
+[16393 ms] Start: Run in container: command -v git >/dev/null 2>&1 && git config --system --replace-all credential.helper '!f() { /root/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node /tmp/vscode-remote-containers-b84e28ab-5bca-4a3b-b516-7a8589f030f2.js git-credential-helper $*; }; f' || true
+[16396 ms] 
+[16396 ms] 
+[16397 ms] Start: Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[16420 ms] Start: Run in container: echo ~
+[16449 ms] Start: Run in container: cat '/root/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/product.json'
+[16456 ms] Start: Run in container: cat '/root/.vscode-server/data/Machine/.connection-token-661626d0e72f97806550790a98fb87116c9db825' 2>/dev/null || (umask 377 && echo '97fbebf8-29a4-4bb0-b1a4-7d2f99434040' >'/root/.vscode-server/data/Machine/.connection-token-661626d0e72f97806550790a98fb87116c9db825-e29a632b-3db5-4a62-924f-abbbd8c915dd' && mv -n '/root/.vscode-server/data/Machine/.connection-token-661626d0e72f97806550790a98fb87116c9db825-e29a632b-3db5-4a62-924f-abbbd8c915dd' '/root/.vscode-server/data/Machine/.connection-token-661626d0e72f97806550790a98fb87116c9db825' && rm -f '/root/.vscode-server/data/Machine/.connection-token-661626d0e72f97806550790a98fb87116c9db825-e29a632b-3db5-4a62-924f-abbbd8c915dd' && cat '/root/.vscode-server/data/Machine/.connection-token-661626d0e72f97806550790a98fb87116c9db825')
+[16461 ms] 4d361f19-e750-43dd-b664-41c0b1dff99d
+[16461 ms] 
+[16462 ms] Start: Starting VS Code Server
+[16462 ms] Start: Preparing Extensions
+[16462 ms] Start: Run in container: test ! -f '/root/.vscode-server/data/Machine/.installExtensionsMarker' && set -o noclobber && mkdir -p '/root/.vscode-server/data/Machine' && { > '/root/.vscode-server/data/Machine/.installExtensionsMarker' ; } 2> /dev/null
+[16465 ms] 
+[16465 ms] 
+[16465 ms] Exit code 1
+[16467 ms] Extensions cache, install extensions: None
+[16467 ms] Start: Run in container: test -d /root/.vscode-server/extensionsCache && ls /root/.vscode-server/extensionsCache || true
+[16470 ms] 
+[16470 ms] 
+[16471 ms] Start: Run in container: test -d /vscode/vscode-server/extensionsCache && ls /vscode/vscode-server/extensionsCache || true
+[16476 ms] christian-kohler.path-intellisense-2.10.0
+christian-kohler.path-intellisense-2.10.0.sigzip
+dbaeumer.vscode-eslint-3.0.34
+dbaeumer.vscode-eslint-3.0.34.sigzip
+esbenp.prettier-vscode-12.4.0
+formulahendry.auto-close-tag-0.5.15
+formulahendry.auto-close-tag-0.5.15.sigzip
+formulahendry.auto-rename-tag-0.1.10
+formulahendry.auto-rename-tag-0.1.10.sigzip
+redhat.java-1.58.0-linux-x64
+redhat.vscode-xml-0.29.3-linux-x64
+ritwickdey.liveserver-5.7.10
+ritwickdey.liveserver-5.7.10.sigzip
+vscjava.vscode-gradle-3.19.0
+vscjava.vscode-java-debug-0.60.0
+vscjava.vscode-java-dependency-0.27.7
+vscjava.vscode-java-pack-0.31.2
+vscjava.vscode-java-test-0.47.0
+vscjava.vscode-maven-0.46.0
+vue.volar-3.3.14
+[16476 ms] 
+[16476 ms] Extensions cache, link in container: None
+[16477 ms] Optimizing extensions for quality: stable
+[16478 ms] Start: Run in container: /root/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/bin/code-server --log debug --force-disable-user-env --server-data-dir /root/.vscode-server --use-host-proxy --telemetry-level all --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /root/.vscode-server/data/Machine/.connection-token-661626d0e72f97806550790a98fb87116c9db825 --extensions-download-dir /root/.vscode-server/extensionsCache --start-server --disable-websocket-compression --skip-requirements-check
+[16615 ms] /root
+[16615 ms] 
+[16615 ms] Start: Run in container: cat <<'EOF-/tmp/vscode-remote-containers-b84e28ab-5bca-4a3b-b516-7a8589f030f2.js' >/tmp/vscode-remote-containers-b84e28ab-5bca-4a3b-b516-7a8589f030f2.js
+[16620 ms] 
+[16620 ms] 
+[16620 ms] Start: Run in container: cat <<'EOF-/tmp/vscode-remote-containers-server-b84e28ab-5bca-4a3b-b516-7a8589f030f2.js' >/tmp/vscode-remote-containers-server-b84e28ab-5bca-4a3b-b516-7a8589f030f2.js_1796198867707
+[16627 ms] 
+[16627 ms] 
+[16715 ms] userEnvProbe PATHs:
+Probe:     '/usr/local/tomcat/bin:/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'
+Container: '/usr/local/tomcat/bin:/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'
+[16716 ms] Start: Run in container: mkdir -p '/tmp/devcontainers-86b97c21-694d-498f-9f84-63216cd82ddc1796198850226' && cat > '/tmp/devcontainers-86b97c21-694d-498f-9f84-63216cd82ddc1796198850226/env-loginInteractiveShell.json' << 'envJSON'
+[16722 ms] 
+[16722 ms] 
+[16878 ms] *
+* Visual Studio Code Server
+*
+* By using the software, you agree to
+* the Visual Studio Code Server License Terms (https://aka.ms/vscode-server-license) and
+* the Microsoft Privacy Statement (https://privacy.microsoft.com/en-US/privacystatement).
+*
+[16887 ms] Server bound to 127.0.0.1:35205 (IPv4)
+Extension host agent listening on 35205
 
-[2026-09-08T10:38:07.527Z] Exit code 1
-[2026-09-08T10:38:07.533Z] Error: Command failed: docker compose -f d:\S4\webdynamique\Framework\testFrameworkperso\docker-compose.yml --profile * config
-[2026-09-08T10:38:07.535Z]     at Qg (c:\Users\Admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.468.0\dist\spec-node\devContainersSpecCLI.js:467:889)
-[2026-09-08T10:38:07.537Z]     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
-[2026-09-08T10:38:07.539Z]     at async AW (c:\Users\Admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.468.0\dist\spec-node\devContainersSpecCLI.js:414:3586)
-[2026-09-08T10:38:07.541Z]     at async kW (c:\Users\Admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.468.0\dist\spec-node\devContainersSpecCLI.js:488:4862)
-[2026-09-08T10:38:07.542Z]     at async hI (c:\Users\Admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.468.0\dist\spec-node\devContainersSpecCLI.js:488:5808)
-[2026-09-08T10:38:07.543Z]     at async C9 (c:\Users\Admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.468.0\dist\spec-node\devContainersSpecCLI.js:669:206)
-[2026-09-08T10:38:07.544Z]     at async I9 (c:\Users\Admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.468.0\dist\spec-node\devContainersSpecCLI.js:668:16607)
-[2026-09-08T10:38:07.546Z]     at async c:\Users\Admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.468.0\dist\spec-node\devContainersSpecCLI.js:488:1917
-[2026-09-08T10:38:07.548Z] Stop (2352 ms): Run: C:\Users\Admin\AppData\Local\Programs\Microsoft VS Code\Code.exe c:\Users\Admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.468.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\Admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-24c0f4c3-08d9-496f-bcbe-6d902ae616c71788863880798 --workspace-folder d:\S4\webdynamique\Framework\testFrameworkperso --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=d:\S4\webdynamique\Framework\testFrameworkperso --id-label devcontainer.config_file=d:\S4\webdynamique\Framework\testFrameworkperso\.devcontainer\devcontainer.json --log-level debug --log-format json --config d:\S4\webdynamique\Framework\testFrameworkperso\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --mount type=bind,source=\\wsl.localhost\Ubuntu-24.04\mnt\wslg\runtime-dir\wayland-0,target=/tmp/vscode-wayland-7a71d54d-59b5-4e41-8799-e9b50e99e5eb.sock --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 218 --terminal-rows 18 --include-configuration --include-merged-configuration
-[2026-09-08T10:38:07.549Z] Exit code 1
-[2026-09-08T10:38:07.557Z] Command failed: C:\Users\Admin\AppData\Local\Programs\Microsoft VS Code\Code.exe c:\Users\Admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.468.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\Admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-24c0f4c3-08d9-496f-bcbe-6d902ae616c71788863880798 --workspace-folder d:\S4\webdynamique\Framework\testFrameworkperso --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=d:\S4\webdynamique\Framework\testFrameworkperso --id-label devcontainer.config_file=d:\S4\webdynamique\Framework\testFrameworkperso\.devcontainer\devcontainer.json --log-level debug --log-format json --config d:\S4\webdynamique\Framework\testFrameworkperso\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --mount type=bind,source=\\wsl.localhost\Ubuntu-24.04\mnt\wslg\runtime-dir\wayland-0,target=/tmp/vscode-wayland-7a71d54d-59b5-4e41-8799-e9b50e99e5eb.sock --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 218 --terminal-rows 18 --include-configuration --include-merged-configuration
-[2026-09-08T10:38:07.558Z] Exit code 1
+[16887 ms] Start: Run in container: echo 35205 >'/root/.vscode-server/data/Machine/.devport-661626d0e72f97806550790a98fb87116c9db825'
+[16891 ms] 
+[16892 ms] 
+[16893 ms] Port forwarding for container port 35205 starts listening on local port.
+[16894 ms] Port forwarding local port 35205 to container port 35205
+[16902 ms] Initializing configuration support...
+[16902 ms] Internal initialization of dev container support package...
+[16906 ms] Start: Run in container: # Test for /root/.gitconfig and git
+[16910 ms] git not found
+[16911 ms] 
+[16911 ms] Exit code 1
+[16914 ms] Start: Run in container: command -v git >/dev/null 2>&1 && git config --global --replace-all credential.helper '!f() { /root/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node /tmp/vscode-remote-containers-b84e28ab-5bca-4a3b-b516-7a8589f030f2.js git-credential-helper $*; }; f' || true
+[16917 ms] 
+[16917 ms] 
+[16918 ms] Port forwarding connection from 61942 > 35205 > 35205 in the container.
+[16919 ms] Start: Run in container: /root/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node -e 
+[17087 ms] Ignoring option 'skip-requirements-check': not supported for server.
+[17095 ms] [08:07:48] 
+
+
+
+
+[17155 ms] [reconnection-grace-time] No CLI argument provided, using default: 10800000ms (10800s)
+[17159 ms] [08:07:48] [AgentHostChannel] Registered lazy IPC channel 'agentHostProxy' with shared endpoint discovery
+[17164 ms] [08:07:48] Extension host agent started.
+[17191 ms] Port forwarding 61942 > 35205 > 35205 stderr: Connection established
+[17227 ms] Port forwarding connection from 19144 > 35205 > 35205 in the container.
+[17228 ms] Start: Run in container: /root/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/node -e 
+[17240 ms] [08:07:48] [127.0.0.1][2c56332e][ManagementConnection] New connection established.
+[17258 ms] [08:07:48] Using cached extensions scan result system file:///vscode/vscode-server/bin/linux-x64/661626d0e72f97806550790a98fb87116c9db825/extensions
+[17264 ms] [08:07:48] ComputeTargetPlatform: linux-x64
+[17268 ms] [08:07:48] No extensions are marked as removed.
+[17292 ms] [08:07:48] Log level changed to info
+[17309 ms] (node:211) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[17431 ms] [08:07:48] [AgentHostChannel] Renderer ctx=[object Object] requested connect to upstream
+[17514 ms] Port forwarding 19144 > 35205 > 35205 stderr: Connection established
+[18572 ms] [08:07:49] [127.0.0.1][e8b04341][ExtensionHostConnection] New connection established.
+[18575 ms] [08:07:49] [127.0.0.1][e8b04341][ExtensionHostConnection] Starting extension host process...
+[18576 ms] [08:07:49] [127.0.0.1][e8b04341][ExtensionHostConnection] <329> Launched Extension Host Process.
+[18592 ms] [IPC Library: Agent Host] Agent host server listening on 127.0.0.1:58098
+[08:07:49] ServerAgentHostManager: agent host started
+[08:07:49] [AgentHostChannel] Opening upstream to 127.0.0.1:58098
+[18959 ms] [08:07:50] [127.0.0.1][e8b04341][ExtensionHostConnection] <329> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
