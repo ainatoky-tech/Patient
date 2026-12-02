@@ -10,18 +10,18 @@ services:
       - type: bind
         source: .
         target: /app
-      
-      - type: volume
-        source: extension
-        target: /root/.vscode-server/extensions
-        volume:
-          subpath: java
 
       - type: volume
         source: maven-multiversion
         target: /root/.vscode-server
         volume:
           subpath: testFramework/java21/vscode-server
+      
+      - type: volume
+        source: extension
+        target: /root/.vscode-server/extensions
+        volume:
+          subpath: java
 
 
     environment:
