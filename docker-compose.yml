@@ -26,8 +26,8 @@ services:
 
     environment:
       - POSTGRES_URL=jdbc:postgresql://postgres:5432/santesys
-      - POSTGRES_USER=patient
-      - POSTGRES_PASSWORD=patient
+      - POSTGRES_USER=administrator
+      - POSTGRES_PASSWORD=administrator
 
   # pour le message blocker
   #message-broker:

@@ -15,6 +15,7 @@ public class Userrepository {
     
     @Autowired 
     private Database database;
+    
 
     public List<UserModel> findall(){
         try(Connection connect = database.getConnection()){

@@ -34,7 +34,7 @@ public class Database {
 
 
     public Connection getConnection() throws SQLException,ClassNotFoundException{
-        Class.forName("com.mysql.cj.jdbc.Driver");
+        Class.forName("org.postgresql.Driver");
         return DriverManager.getConnection(url, username, password);
     }    
 }
