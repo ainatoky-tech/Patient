@@ -21,6 +21,7 @@ Gerer les patients
 - CRUD patient
 - Gestion des roles (medecin, patient, anonyme)
 - Fabriquer un modele de classification pour deduire la maladie a partir des symptomes et parametres (tension, temperature, genre homme/femme, age).
+- lors de l'insertion de patient il enverra un message contenant l'id du client nouvellement créer dans le message blocker , il sera insérer dans la queue pour générer le qrcode
 
 ## Technologies
 - Notre framework fait maison
@@ -61,7 +62,21 @@ Le consumer demande la queue au producer et le producer lui envoie le qrcode (le
 
 faire un standalone qui consume le message blocker
 
+le consumer doit toujours demander s'il y a un nouvel arrivage de message dans la queue 
 
+## Sprint 4 : consultation médecin (pas d'analyse mais paramêtre et ordonnance seulement)
+il faut montre la page résultant du qrcode , il faut montre les paramêtres du patient à tel date , et l'ordonnance qu'il y a à tel date  
+il faut montrer: la température , le poids , le pouls , la tension artérielle pour les paramêtres  , il faut aussi montrer le médecin qui a effectuer l'ordonnance
+
+table d'association consultation : médecin , patient , date et heure , etablissement médical 
+1 consulation -> 1 paramêtre -> 1 ordonnance
+donc pas de préscription médicale pour l'instant mais c'est la consultation 
+mais pour l'instant il faut ajouté dans les consultations il faut les médicament ,leur nom seulement pour l'instant et mettre la posologie dans l'ordonnance, avec le nombre de jours que durera la prise de medoc  
+une ordonnance -> plusieur medicament   
 ----
+
+Rappel le lien url qui appelle une page php dans qrcode appelle une api(attention l'api est en java) et dans cette api permettre de consulter les listes de consultation par patient 
+l'affichage du qrcode metter le dans le fiche patient .java et le qrcode on lui donne le qrcode pour permettre de consulter la page php dans le tel  
+le api en java renvoie un json sur l'id concerné du patient  
 ## Deadline
 Jusqu'a fin S6

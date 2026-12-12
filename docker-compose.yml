@@ -20,8 +20,6 @@ services:
       - type: volume
         source: extension
         target: /root/.vscode-server/extensions
-        volume:
-          subpath: java
 
 
     environment:
@@ -30,20 +28,20 @@ services:
       - POSTGRES_PASSWORD=administrator
 
   # pour le message blocker
-  #message-broker:
-  #  image: rabbitmq:3-management-alpine
-  #  container_name: SanteSysBroker
-  #  ports:
-  #    - "5672:5672"   # Port de communication AMQP
-  #    - "15672:15672" # Interface Web de gestion (guest/guest)
-  #  networks:
-  #    - dev-network
+  message-broker:
+    image: rabbitmq:3-management-alpine
+    container_name: SanteSysBroker
+    ports:
+      - "5672:5672"   # Port de communication AMQP
+      - "15672:15672" # Interface Web de gestion (guest/guest)
+    networks:
+      - dev-network
 
   BackendPhp:
     image: php-pur:1.0
     container_name: BackendPhpMf
     ports:
-      - "8082:8080"
+      - "8081:8080"
     networks:
       - intern-network
     volumes:
@@ -54,8 +52,10 @@ services:
       - type: volume
         source: extension
         target: /root/.vscode-server/extensions
-        volume:
-          subpath: php
+
+      - type: bind
+        source: ./docker/apache2/000-default.conf
+        target: /etc/apache2/sites-available/000-default.conf
 
   BackendHttp:
     image: httpd:alpine
@@ -69,6 +69,7 @@ services:
       - type: volume
         source: maven-multiversion
         target: /usr/local/apache2/htdocs/cdn
+        read_only: true
         volume:
           subpath: testFramework/http/cdn
     
@@ -82,8 +83,6 @@ services:
       - type: volume
         source: extension
         target: /root/.vscode-server/extensions
-        volume:
-          subpath: python
           
 
       - type: volume
@@ -91,6 +90,15 @@ services:
         target: /root/.vscode-server
         volume:
           subpath: testFramework/python/vscode-server
+      
+      # mise en place du transfert du qrcode dans le conteneur http
+      # puisque python génère le qrcode , il devra l'envoyer pour être stocker donc il a besoin d'un accès avec le cdn 
+      - type: volume
+        source: maven-multiversion
+        target: /data/cdn
+        volume:
+          subpath: testFramework/http/cdn
+      
     command: tail -f /dev/null
 
 networks:

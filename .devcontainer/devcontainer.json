@@ -37,7 +37,5 @@
             "extensions": [
             ]
         }
-    },
-
-    "forwardPorts": [8080]
+    }
 }
