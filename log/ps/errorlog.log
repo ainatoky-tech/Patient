@@ -1,71 +1,71 @@
-[2026-12-12T09:52:47.041Z] Dev Containers 0.489.0 in VS Code 1.149.0 (fd90a6deb021003d28f232fd2199a70348aa3d28).
-[2026-12-12T09:52:47.041Z] Start: Resolving Remote
-[2026-12-12T09:52:47.084Z] Setting up container for folder or workspace: c:\Toky\webdynamique\Patient
-[2026-12-12T09:52:47.085Z] Context: desktop-linux
-[2026-12-12T09:52:47.102Z] Start: Run: wsl -l -v
-[2026-12-12T09:52:47.196Z] Stop (94 ms): Run: wsl -l -v
-[2026-12-12T09:52:47.197Z] Start: Run: wsl -d docker-desktop -e /bin/sh -c echo ~
-[2026-12-12T09:52:47.395Z] Stop (198 ms): Run: wsl -d docker-desktop -e /bin/sh -c echo ~
-[2026-12-12T09:52:47.399Z] Start: Run: wsl -d docker-desktop -e /bin/sh -c cd '/root' && /bin/sh
-[2026-12-12T09:52:47.410Z] Start: Run in host: id -un
-[2026-12-12T09:52:47.527Z] root
-[2026-12-12T09:52:47.527Z] 
-[2026-12-12T09:52:47.527Z] Stop (117 ms): Run in host: id -un
-[2026-12-12T09:52:47.528Z] Start: Run in host:  (command -v getent >/dev/null 2>&1 && getent passwd 'root' || grep -E '^root|^[^:]*:[^:]*:root:' /etc/passwd || true)
-[2026-12-12T09:52:47.531Z] Stop (3 ms): Run in host:  (command -v getent >/dev/null 2>&1 && getent passwd 'root' || grep -E '^root|^[^:]*:[^:]*:root:' /etc/passwd || true)
-[2026-12-12T09:52:47.531Z] Start: Run in host: echo ~
-[2026-12-12T09:52:47.533Z] /root
-[2026-12-12T09:52:47.533Z] 
-[2026-12-12T09:52:47.533Z] Stop (2 ms): Run in host: echo ~
-[2026-12-12T09:52:47.534Z] Start: Run in host: test -f '/root/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node'
-[2026-12-12T09:52:47.535Z] 
-[2026-12-12T09:52:47.536Z] 
-[2026-12-12T09:52:47.536Z] Exit code 1
-[2026-12-12T09:52:47.536Z] Stop (2 ms): Run in host: test -f '/root/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node'
-[2026-12-12T09:52:47.536Z] Start: Run in host: test -f '/root/.vscode/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node'
-[2026-12-12T09:52:47.538Z] 
-[2026-12-12T09:52:47.538Z] 
-[2026-12-12T09:52:47.538Z] Exit code 1
-[2026-12-12T09:52:47.539Z] Stop (3 ms): Run in host: test -f '/root/.vscode/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node'
-[2026-12-12T09:52:47.539Z] Start: Run in host: test -f '/root/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/node'
-[2026-12-12T09:52:47.540Z] 
-[2026-12-12T09:52:47.541Z] 
-[2026-12-12T09:52:47.541Z] Exit code 1
-[2026-12-12T09:52:47.541Z] Stop (2 ms): Run in host: test -f '/root/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/node'
-[2026-12-12T09:52:47.541Z] Start: Run in host: test -f '/root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/node'
-[2026-12-12T09:52:47.544Z] 
-[2026-12-12T09:52:47.544Z] 
-[2026-12-12T09:52:47.544Z] Exit code 1
-[2026-12-12T09:52:47.544Z] Stop (3 ms): Run in host: test -f '/root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/node'
-[2026-12-12T09:52:47.544Z] Start: Run in host: uname -s
-[2026-12-12T09:52:47.546Z] Linux
-[2026-12-12T09:52:47.547Z] 
-[2026-12-12T09:52:47.547Z] Stop (3 ms): Run in host: uname -s
-[2026-12-12T09:52:47.547Z] Start: Run in host: uname -m
-[2026-12-12T09:52:47.548Z] x86_64
-[2026-12-12T09:52:47.549Z] 
-[2026-12-12T09:52:47.549Z] Stop (2 ms): Run in host: uname -m
-[2026-12-12T09:52:47.549Z] Start: Run in host: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
-[2026-12-12T09:52:47.551Z] PRETTY_NAME="Docker Desktop"
-[2026-12-12T09:52:47.551Z] 
-[2026-12-12T09:52:47.551Z] Stop (2 ms): Run in host: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
-[2026-12-12T09:52:55.980Z] Start: Installing VS Code Server
-[2026-12-12T09:52:55.980Z] Start: Run in host: mkdir -p /root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797069175980
-[2026-12-12T09:52:55.986Z] 
-[2026-12-12T09:52:55.986Z] mkdir: can't create directory '/root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797069175980': Read-only file system
-[2026-12-12T09:52:55.986Z] Exit code 1
-[2026-12-12T09:52:55.986Z] Stop (6 ms): Run in host: mkdir -p /root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797069175980
-[2026-12-12T09:52:55.987Z] Start: Run in host: rm -rf /root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797069175980
-[2026-12-12T09:52:55.991Z] 
-[2026-12-12T09:52:55.991Z] 
-[2026-12-12T09:52:55.991Z] Stop (4 ms): Run in host: rm -rf /root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797069175980
-[2026-12-12T09:52:55.991Z] Stop (11 ms): Installing VS Code Server
-[2026-12-12T09:52:55.991Z] Could not connect to WSL.
-[2026-12-12T09:52:55.992Z] Command in host failed: mkdir -p /root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797069175980
-[2026-12-12T09:52:55.992Z] mkdir: can't create directory '/root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797069175980': Read-only file system
-[2026-12-12T09:52:55.995Z] Start: Check Docker is running
-[2026-12-12T09:52:55.995Z] Start: Run: docker version
-[2026-12-12T09:52:56.159Z] Client: Docker Engine - Community
+[2026-12-12T10:52:32.837Z] Dev Containers 0.489.0 in VS Code 1.149.0 (fd90a6deb021003d28f232fd2199a70348aa3d28).
+[2026-12-12T10:52:32.837Z] Start: Resolving Remote
+[2026-12-12T10:52:32.877Z] Setting up container for folder or workspace: c:\Toky\webdynamique\Patient
+[2026-12-12T10:52:32.877Z] Context: desktop-linux
+[2026-12-12T10:52:32.894Z] Start: Run: wsl -l -v
+[2026-12-12T10:52:33.061Z] Stop (167 ms): Run: wsl -l -v
+[2026-12-12T10:52:33.063Z] Start: Run: wsl -d docker-desktop -e /bin/sh -c echo ~
+[2026-12-12T10:52:33.374Z] Stop (311 ms): Run: wsl -d docker-desktop -e /bin/sh -c echo ~
+[2026-12-12T10:52:33.379Z] Start: Run: wsl -d docker-desktop -e /bin/sh -c cd '/root' && /bin/sh
+[2026-12-12T10:52:33.399Z] Start: Run in host: id -un
+[2026-12-12T10:52:33.550Z] root
+[2026-12-12T10:52:33.550Z] 
+[2026-12-12T10:52:33.551Z] Stop (152 ms): Run in host: id -un
+[2026-12-12T10:52:33.551Z] Start: Run in host:  (command -v getent >/dev/null 2>&1 && getent passwd 'root' || grep -E '^root|^[^:]*:[^:]*:root:' /etc/passwd || true)
+[2026-12-12T10:52:33.566Z] Stop (15 ms): Run in host:  (command -v getent >/dev/null 2>&1 && getent passwd 'root' || grep -E '^root|^[^:]*:[^:]*:root:' /etc/passwd || true)
+[2026-12-12T10:52:33.567Z] Start: Run in host: echo ~
+[2026-12-12T10:52:33.569Z] /root
+[2026-12-12T10:52:33.570Z] 
+[2026-12-12T10:52:33.570Z] Stop (3 ms): Run in host: echo ~
+[2026-12-12T10:52:33.571Z] Start: Run in host: test -f '/root/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node'
+[2026-12-12T10:52:33.574Z] 
+[2026-12-12T10:52:33.574Z] 
+[2026-12-12T10:52:33.574Z] Exit code 1
+[2026-12-12T10:52:33.574Z] Stop (3 ms): Run in host: test -f '/root/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node'
+[2026-12-12T10:52:33.575Z] Start: Run in host: test -f '/root/.vscode/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node'
+[2026-12-12T10:52:33.578Z] 
+[2026-12-12T10:52:33.578Z] 
+[2026-12-12T10:52:33.578Z] Exit code 1
+[2026-12-12T10:52:33.578Z] Stop (3 ms): Run in host: test -f '/root/.vscode/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node'
+[2026-12-12T10:52:33.578Z] Start: Run in host: test -f '/root/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/node'
+[2026-12-12T10:52:33.581Z] 
+[2026-12-12T10:52:33.581Z] 
+[2026-12-12T10:52:33.582Z] Exit code 1
+[2026-12-12T10:52:33.582Z] Stop (4 ms): Run in host: test -f '/root/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/node'
+[2026-12-12T10:52:33.582Z] Start: Run in host: test -f '/root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/node'
+[2026-12-12T10:52:33.585Z] 
+[2026-12-12T10:52:33.585Z] 
+[2026-12-12T10:52:33.585Z] Exit code 1
+[2026-12-12T10:52:33.586Z] Stop (4 ms): Run in host: test -f '/root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/node'
+[2026-12-12T10:52:33.586Z] Start: Run in host: uname -s
+[2026-12-12T10:52:33.590Z] Linux
+[2026-12-12T10:52:33.590Z] 
+[2026-12-12T10:52:33.590Z] Stop (4 ms): Run in host: uname -s
+[2026-12-12T10:52:33.591Z] Start: Run in host: uname -m
+[2026-12-12T10:52:33.594Z] x86_64
+[2026-12-12T10:52:33.595Z] 
+[2026-12-12T10:52:33.595Z] Stop (4 ms): Run in host: uname -m
+[2026-12-12T10:52:33.595Z] Start: Run in host: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-12-12T10:52:33.602Z] PRETTY_NAME="Docker Desktop"
+[2026-12-12T10:52:33.603Z] 
+[2026-12-12T10:52:33.603Z] Stop (8 ms): Run in host: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-12-12T10:52:42.863Z] Start: Installing VS Code Server
+[2026-12-12T10:52:42.863Z] Start: Run in host: mkdir -p /root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797072762863
+[2026-12-12T10:52:42.869Z] 
+[2026-12-12T10:52:42.869Z] mkdir: can't create directory '/root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797072762863': Read-only file system
+[2026-12-12T10:52:42.869Z] Exit code 1
+[2026-12-12T10:52:42.869Z] Stop (6 ms): Run in host: mkdir -p /root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797072762863
+[2026-12-12T10:52:42.870Z] Start: Run in host: rm -rf /root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797072762863
+[2026-12-12T10:52:42.873Z] 
+[2026-12-12T10:52:42.874Z] 
+[2026-12-12T10:52:42.874Z] Stop (4 ms): Run in host: rm -rf /root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797072762863
+[2026-12-12T10:52:42.874Z] Stop (11 ms): Installing VS Code Server
+[2026-12-12T10:52:42.875Z] Could not connect to WSL.
+[2026-12-12T10:52:42.875Z] Command in host failed: mkdir -p /root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797072762863
+[2026-12-12T10:52:42.875Z] mkdir: can't create directory '/root/.vscode-remote-containers/bin/fd90a6deb021003d28f232fd2199a70348aa3d28_1797072762863': Read-only file system
+[2026-12-12T10:52:42.880Z] Start: Check Docker is running
+[2026-12-12T10:52:42.880Z] Start: Run: docker version
+[2026-12-12T10:52:43.060Z] Client: Docker Engine - Community
  Version:           29.10.1
  API version:       1.57
  Go version:        go1.27.4
@@ -74,8 +74,8 @@
  OS/Arch:           windows/amd64
  Context:           desktop-linux
 
-[2026-12-12T09:52:56.159Z] Server: Docker Desktop 4.102.0 (247973)
- Engine:
+Server: Docker Desktop 4.102.0 (247973)
+[2026-12-12T10:52:43.060Z]  Engine:
   Version:          29.10.1
   API version:      1.57 (minimum version 1.40)
   Go version:       go1.27.4
@@ -92,43 +92,42 @@
  docker-init:
   Version:          0.19.0
   GitCommit:        de40ad0
-[2026-12-12T09:52:56.176Z] Stop (181 ms): Run: docker version
-[2026-12-12T09:52:56.177Z] Stop (182 ms): Check Docker is running
-[2026-12-12T09:52:56.179Z] Start: Run: docker volume ls -q
-[2026-12-12T09:52:56.316Z] Stop (137 ms): Run: docker volume ls -q
-[2026-12-12T09:52:56.317Z] Start: Run: docker ps -q -a --filter label=vsch.local.folder=c:\Toky\webdynamique\Patient --filter label=vsch.quality=stable
-[2026-12-12T09:52:56.441Z] Stop (124 ms): Run: docker ps -q -a --filter label=vsch.local.folder=c:\Toky\webdynamique\Patient --filter label=vsch.quality=stable
-[2026-12-12T09:52:56.442Z] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient --filter label=devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json
-[2026-12-12T09:52:56.600Z] Stop (158 ms): Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient --filter label=devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json
-[2026-12-12T09:52:56.601Z] Start: Run: docker inspect --type container 46b313e59d2a
-[2026-12-12T09:52:56.719Z] Stop (118 ms): Run: docker inspect --type container 46b313e59d2a
-[2026-12-12T09:52:56.720Z] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient --filter label=devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json
-[2026-12-12T09:52:56.827Z] Stop (107 ms): Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient --filter label=devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json
-[2026-12-12T09:52:56.827Z] Start: Run: docker inspect --type container 46b313e59d2a
-[2026-12-12T09:52:56.937Z] Stop (110 ms): Run: docker inspect --type container 46b313e59d2a
-[2026-12-12T09:52:56.938Z] Running Dev Containers CLI:   up --user-data-folder c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-4e0b2a58-ed1a-4122-b513-c0976a21da1b1797069165866 --workspace-folder c:\Toky\webdynamique\Patient --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=c:\Toky\webdynamique\Patient --id-label devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --log-level debug --log-format json --config c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --include-configuration --include-merged-configuration
-[2026-12-12T09:52:56.944Z] ProxyResolver#loadSystemCertificates count (5ms)
-[2026-12-12T09:52:57.010Z] ProxyResolver#filterExpiredCertificates count filtered
-[2026-12-12T09:52:57.115Z] Start: Run: C:\Program Files\Microsoft VS Code\Code.exe c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-4e0b2a58-ed1a-4122-b513-c0976a21da1b1797069165866 --workspace-folder c:\Toky\webdynamique\Patient --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=c:\Toky\webdynamique\Patient --id-label devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --log-level debug --log-format json --config c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --include-configuration --include-merged-configuration
-[2026-12-12T09:52:57.376Z] @devcontainers/cli 0.92.0. Node.js v24.22.3. win32 10.0.26300 x64.
-[2026-12-12T09:52:57.376Z] Start: Run: docker buildx version
-[2026-12-12T09:52:57.614Z] Stop (238 ms): Run: docker buildx version
-[2026-12-12T09:52:57.615Z] github.com/docker/buildx v0.39.0 360040a78d6113dc84e5d4dcdf0f438e1be7a41f
-[2026-12-12T09:52:57.615Z] 
-[2026-12-12T09:52:57.615Z] Start: Run: docker -v
-[2026-12-12T09:52:57.702Z] Stop (87 ms): Run: docker -v
-[2026-12-12T09:52:57.703Z] Start: Run: docker version --format {{.Server.Version}}
-[2026-12-12T09:52:57.834Z] Stop (131 ms): Run: docker version --format {{.Server.Version}}
-[2026-12-12T09:52:57.834Z] 29.10.1
-[2026-12-12T09:52:57.834Z] 
-[2026-12-12T09:52:57.834Z] Start: Resolving Remote
-[2026-12-12T09:52:57.855Z] Loading 35 extra certificates from C:\Users\admin\AppData\Local\Temp\vsch\certificates-1dafe1fd3fee3d28917de905651c4816be81f204bc7d458621f3d72a71dd2769.pem.
-[2026-12-12T09:52:58.538Z] Start: Run: docker compose version --short
-[2026-12-12T09:52:58.793Z] Stop (255 ms): Run: docker compose version --short
-[2026-12-12T09:52:58.793Z] Docker Compose version: 5.8.1
-[2026-12-12T09:52:58.793Z] Start: Run: docker compose -f c:\Toky\webdynamique\Patient\docker-compose.yml --profile * config
-[2026-12-12T09:52:59.181Z] Stop (388 ms): Run: docker compose -f c:\Toky\webdynamique\Patient\docker-compose.yml --profile * config
-[2026-12-12T09:52:59.181Z] name: patient
+[2026-12-12T10:52:43.072Z] Stop (192 ms): Run: docker version
+[2026-12-12T10:52:43.072Z] Stop (192 ms): Check Docker is running
+[2026-12-12T10:52:43.073Z] Start: Run: docker volume ls -q
+[2026-12-12T10:52:43.251Z] Stop (178 ms): Run: docker volume ls -q
+[2026-12-12T10:52:43.252Z] Start: Run: docker ps -q -a --filter label=vsch.local.folder=c:\Toky\webdynamique\Patient --filter label=vsch.quality=stable
+[2026-12-12T10:52:43.376Z] Stop (124 ms): Run: docker ps -q -a --filter label=vsch.local.folder=c:\Toky\webdynamique\Patient --filter label=vsch.quality=stable
+[2026-12-12T10:52:43.377Z] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient --filter label=devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json
+[2026-12-12T10:52:43.497Z] Stop (120 ms): Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient --filter label=devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json
+[2026-12-12T10:52:43.497Z] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient
+[2026-12-12T10:52:43.612Z] Stop (115 ms): Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient
+[2026-12-12T10:52:43.613Z] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient --filter label=devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json
+[2026-12-12T10:52:43.727Z] Stop (114 ms): Run: docker ps -q -a --filter label=devcontainer.local_folder=c:\Toky\webdynamique\Patient --filter label=devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json
+[2026-12-12T10:52:43.728Z] Running Dev Containers CLI:   up --user-data-folder c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-77cb4c42-b1a3-421a-bc92-1036105885331797072751745 --workspace-folder c:\Toky\webdynamique\Patient --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=c:\Toky\webdynamique\Patient --id-label devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --log-level debug --log-format json --config c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 168 --terminal-rows 18 --include-configuration --include-merged-configuration
+[2026-12-12T10:52:43.735Z] ProxyResolver#loadSystemCertificates count (6ms)
+[2026-12-12T10:52:43.751Z] ProxyResolver#filterExpiredCertificates count filtered
+[2026-12-12T10:52:43.834Z] Start: Run: C:\Program Files\Microsoft VS Code\Code.exe c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-77cb4c42-b1a3-421a-bc92-1036105885331797072751745 --workspace-folder c:\Toky\webdynamique\Patient --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=c:\Toky\webdynamique\Patient --id-label devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --log-level debug --log-format json --config c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 168 --terminal-rows 18 --include-configuration --include-merged-configuration
+[2026-12-12T10:52:44.077Z] @devcontainers/cli 0.92.0. Node.js v24.22.3. win32 10.0.26300 x64.
+[2026-12-12T10:52:44.077Z] Start: Run: docker buildx version
+[2026-12-12T10:52:44.404Z] Stop (327 ms): Run: docker buildx version
+[2026-12-12T10:52:44.404Z] github.com/docker/buildx v0.39.0 360040a78d6113dc84e5d4dcdf0f438e1be7a41f
+[2026-12-12T10:52:44.404Z] 
+[2026-12-12T10:52:44.404Z] Start: Run: docker -v
+[2026-12-12T10:52:44.500Z] Stop (96 ms): Run: docker -v
+[2026-12-12T10:52:44.501Z] Start: Run: docker version --format {{.Server.Version}}
+[2026-12-12T10:52:44.634Z] Stop (133 ms): Run: docker version --format {{.Server.Version}}
+[2026-12-12T10:52:44.634Z] 29.10.1
+[2026-12-12T10:52:44.635Z] 
+[2026-12-12T10:52:44.635Z] Start: Resolving Remote
+[2026-12-12T10:52:44.641Z] Loading 35 extra certificates from C:\Users\admin\AppData\Local\Temp\vsch\certificates-1dafe1fd3fee3d28917de905651c4816be81f204bc7d458621f3d72a71dd2769.pem.
+[2026-12-12T10:52:44.673Z] Failed to fetch control manifest: getaddrinfo ENOTFOUND containers.dev
+[2026-12-12T10:52:44.675Z] Start: Run: docker compose version --short
+[2026-12-12T10:52:44.896Z] Stop (221 ms): Run: docker compose version --short
+[2026-12-12T10:52:44.897Z] Docker Compose version: 5.8.1
+[2026-12-12T10:52:44.897Z] Start: Run: docker compose -f c:\Toky\webdynamique\Patient\docker-compose.yml --profile * config
+[2026-12-12T10:52:45.134Z] Stop (237 ms): Run: docker compose -f c:\Toky\webdynamique\Patient\docker-compose.yml --profile * config
+[2026-12-12T10:52:45.134Z] name: patient
 services:
   BackendHttp:
     container_name: BackendHttp
@@ -244,1399 +243,265 @@ volumes:
   maven-multiversion:
     name: maven-multiversion
     external: true
-[2026-12-12T09:52:59.189Z] Start: Run: docker ps -q -a --filter label=com.docker.compose.project=patient --filter label=com.docker.compose.service=BackendJavaMf
-[2026-12-12T09:52:59.321Z] Stop (132 ms): Run: docker ps -q -a --filter label=com.docker.compose.project=patient --filter label=com.docker.compose.service=BackendJavaMf
-[2026-12-12T09:52:59.322Z] Start: Run: docker inspect --type container 46b313e59d2a
-[2026-12-12T09:52:59.429Z] Stop (107 ms): Run: docker inspect --type container 46b313e59d2a
-[2026-12-12T09:52:59.430Z] Start: Run: docker events --format {{json .}} --filter event=start
-[2026-12-12T09:52:59.446Z] PersistedPath=c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data, ContainerHasLabels=true
-[2026-12-12T09:52:59.446Z] Container was created with these config files: c:\Toky\webdynamique\Patient\docker-compose.yml,c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data\docker-compose\docker-compose.devcontainer.containerFeatures-1796218760511-438505f1-c13c-4aa2-a77b-a5ca5f740c20.yml
-[2026-12-12T09:52:59.446Z] Expected to find a docker-compose file prefixed with docker-compose.devcontainer.build, but did not.
-[2026-12-12T09:52:59.449Z] Restoring c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data\docker-compose\docker-compose.devcontainer.containerFeatures-1796218760511-438505f1-c13c-4aa2-a77b-a5ca5f740c20.yml from persisted storage
-[2026-12-12T09:52:59.449Z] Start: Run: docker compose --project-name patient -f c:\Toky\webdynamique\Patient\docker-compose.yml -f c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data\docker-compose\docker-compose.devcontainer.containerFeatures-1796218760511-438505f1-c13c-4aa2-a77b-a5ca5f740c20.yml up -d --no-recreate
-[2026-12-12T09:52:59.552Z] 
-[2026-12-12T09:52:59.944Z] [+] up 0/1
-- Image rabbitmq:3-management-alpine Pulling0.1s
+[2026-12-12T10:52:45.141Z] Start: Run: docker ps -q -a --filter label=com.docker.compose.project=patient --filter label=com.docker.compose.service=BackendJavaMf
+[2026-12-12T10:52:45.250Z] Stop (109 ms): Run: docker ps -q -a --filter label=com.docker.compose.project=patient --filter label=com.docker.compose.service=BackendJavaMf
+[2026-12-12T10:52:45.251Z] Start: Run: docker events --format {{json .}} --filter event=start
+[2026-12-12T10:52:45.275Z] PersistedPath=c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data, ContainerHasLabels=false
+[2026-12-12T10:52:45.276Z] Start: Run: docker compose -f c:\Toky\webdynamique\Patient\docker-compose.yml --profile * config
+[2026-12-12T10:52:45.566Z] Stop (290 ms): Run: docker compose -f c:\Toky\webdynamique\Patient\docker-compose.yml --profile * config
+[2026-12-12T10:52:45.566Z] name: patient
+services:
+  BackendHttp:
+    container_name: BackendHttp
+    image: httpd:alpine
+    networks:
+      dev-network: null
+    volumes:
+      - type: volume
+        source: maven-multiversion
+        target: /usr/local/apache2/htdocs/cdn
+        read_only: true
+        volume:
+          subpath: testFramework/http/cdn
+    ports:
+      - mode: ingress
+        target: 80
+        published: "80"
+        protocol: tcp
+  BackendJavaMf:
+    container_name: BackendJavaMf
+    environment:
+      POSTGRES_PASSWORD: administrator
+      POSTGRES_URL: jdbc:postgresql://postgres:5432/santesys
+      POSTGRES_USER: administrator
+    image: javasimple:1.0
+    networks:
+      dev-network: null
+    volumes:
+      - type: bind
+        source: c:\Toky\webdynamique\Patient
+        target: /app
+      - type: volume
+        source: maven-multiversion
+        target: /root/.vscode-server
+        volume:
+          subpath: testFramework/java21/vscode-server
+      - type: volume
+        source: extension
+        target: /root/.vscode-server/extensions
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8081"
+        protocol: tcp
+  BackendPhp:
+    container_name: BackendPhpMf
+    image: php-pur:1.0
+    networks:
+      intern-network: null
+    volumes:
+      - type: bind
+        source: c:\Toky\webdynamique\Patient
+        target: /var/www/html
+      - type: volume
+        source: extension
+        target: /root/.vscode-server/extensions
+      - type: bind
+        source: c:\Toky\webdynamique\Patient\docker\apache2\000-default.conf
+        target: /etc/apache2/sites-available/000-default.conf
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8081"
+        protocol: tcp
+  BackendPython:
+    container_name: BackendPython
+    command:
+      - tail
+      - -f
+      - /dev/null
+    image: python:3.12-slim
+    networks:
+      dev-network: null
+    volumes:
+      - type: volume
+        source: extension
+        target: /root/.vscode-server/extensions
+      - type: volume
+        source: maven-multiversion
+        target: /root/.vscode-server
+        volume:
+          subpath: testFramework/python/vscode-server
+      - type: volume
+        source: maven-multiversion
+        target: /data/cdn
+        volume:
+          subpath: testFramework/http/cdn
+  message-broker:
+    container_name: SanteSysBroker
+    image: rabbitmq:3-management-alpine
+    networks:
+      dev-network: null
+    ports:
+      - mode: ingress
+        target: 5672
+        published: "5672"
+        protocol: tcp
+      - mode: ingress
+        target: 15672
+        published: "15672"
+        protocol: tcp
+networks:
+  dev-network:
+    name: dev-network
+    external: true
+  intern-network:
+    name: intern-network
+    external: true
+volumes:
+  extension:
+    name: extension
+    external: true
+  maven-multiversion:
+    name: maven-multiversion
+    external: true
+[2026-12-12T10:52:45.567Z] Start: Run: docker inspect --type image javasimple:1.0
+[2026-12-12T10:52:45.746Z] Stop (179 ms): Run: docker inspect --type image javasimple:1.0
+[2026-12-12T10:52:45.748Z] Start: Run: docker compose --project-name patient -f c:\Toky\webdynamique\Patient\docker-compose.yml build
+[2026-12-12T10:52:45.827Z] 
+[2026-12-12T10:52:46.069Z] WARN[0000] No services to build
 ]0;C:\Users\admin\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe
-[2026-12-12T09:52:59.958Z] 
-[2026-12-12T09:53:00.044Z]  - Image rabbitmq:3-management-alpine Pulling0.2s
-[2026-12-12T09:53:00.067Z] 
-[2026-12-12T09:53:00.144Z]  - Image rabbitmq:3-management-alpine Pulling0.3s
-[2026-12-12T09:53:00.161Z] 
-[2026-12-12T09:53:00.244Z]  - Image rabbitmq:3-management-alpine Pulling0.4s
-[2026-12-12T09:53:00.263Z] 
-[2026-12-12T09:53:00.344Z]  - Image rabbitmq:3-management-alpine Pulling0.5s
-[2026-12-12T09:53:00.446Z]  - Image rabbitmq:3-management-alpine Pulling0.6s
-[2026-12-12T09:53:00.456Z] 
-[2026-12-12T09:53:00.544Z]  - Image rabbitmq:3-management-alpine Pulling0.7s
-[2026-12-12T09:53:00.565Z] 
-[2026-12-12T09:53:00.644Z]  - Image rabbitmq:3-management-alpine Pulling0.8s
-[2026-12-12T09:53:00.659Z] 
-[2026-12-12T09:53:00.744Z]  - Image rabbitmq:3-management-alpine Pulling0.9s
-[2026-12-12T09:53:00.845Z]  - Image rabbitmq:3-management-alpine Pulling1.0s
-[2026-12-12T09:53:00.944Z]  - Image rabbitmq:3-management-alpine Pulling1.1s
-[2026-12-12T09:53:00.960Z] 
-[2026-12-12T09:53:01.044Z]  - Image rabbitmq:3-management-alpine Pulling1.2s
-[2026-12-12T09:53:01.145Z]  - Image rabbitmq:3-management-alpine Pulling1.3s
-[2026-12-12T09:53:01.164Z] 
-[2026-12-12T09:53:01.244Z]  - Image rabbitmq:3-management-alpine Pulling1.4s
-[2026-12-12T09:53:01.260Z] 
-[2026-12-12T09:53:01.344Z]  - Image rabbitmq:3-management-alpine Pulling1.5s
-[2026-12-12T09:53:01.444Z]  - Image rabbitmq:3-management-alpine Pulling1.6s
-[2026-12-12T09:53:01.466Z] 
-[2026-12-12T09:53:01.544Z]  - Image rabbitmq:3-management-alpine Pulling1.7s
-[2026-12-12T09:53:01.563Z] 
-[2026-12-12T09:53:01.645Z]  - Image rabbitmq:3-management-alpine Pulling1.8s
-[2026-12-12T09:53:01.657Z] 
-[2026-12-12T09:53:01.745Z]  - Image rabbitmq:3-management-alpine Pulling1.9s
-[2026-12-12T09:53:01.845Z]  - Image rabbitmq:3-management-alpine Pulling2.0s
-[2026-12-12T09:53:01.867Z] 
-[2026-12-12T09:53:01.944Z]  - Image rabbitmq:3-management-alpine Pulling2.1s
-[2026-12-12T09:53:02.045Z]  - Image rabbitmq:3-management-alpine Pulling2.2s
-[2026-12-12T09:53:02.058Z] 
-[2026-12-12T09:53:02.144Z]  - Image rabbitmq:3-management-alpine Pulling2.3s
-[2026-12-12T09:53:02.245Z]  - Image rabbitmq:3-management-alpine Pulling2.4s
-[2026-12-12T09:53:02.345Z]  - Image rabbitmq:3-management-alpine Pulling2.5s
-[2026-12-12T09:53:02.444Z]  - Image rabbitmq:3-management-alpine Pulling2.6s
-[2026-12-12T09:53:02.545Z]  - Image rabbitmq:3-management-alpine Pulling2.7s
-[2026-12-12T09:53:02.644Z]  - Image rabbitmq:3-management-alpine Pulling2.8s
-[2026-12-12T09:53:02.744Z]  - Image rabbitmq:3-management-alpine Pulling2.9s
-[2026-12-12T09:53:02.755Z] 
-[2026-12-12T09:53:02.844Z]  - Image rabbitmq:3-management-alpine Pulling3.0s
-[2026-12-12T09:53:02.867Z] 
-[2026-12-12T09:53:02.945Z]  - Image rabbitmq:3-management-alpine Pulling3.1s
-[2026-12-12T09:53:02.961Z] 
-[2026-12-12T09:53:03.045Z]  - Image rabbitmq:3-management-alpine Pulling3.2s
-[2026-12-12T09:53:03.145Z]  - Image rabbitmq:3-management-alpine Pulling3.3s
-[2026-12-12T09:53:03.246Z]  - Image rabbitmq:3-management-alpine Pulling3.4s
-[2026-12-12T09:53:03.262Z] 
-[2026-12-12T09:53:03.345Z]  - Image rabbitmq:3-management-alpine Pulling3.5s
-[2026-12-12T09:53:03.444Z]  - Image rabbitmq:3-management-alpine Pulling3.6s
-[2026-12-12T09:53:03.545Z]  - Image rabbitmq:3-management-alpine Pulling3.7s
-[2026-12-12T09:53:03.644Z]  - Image rabbitmq:3-management-alpine Pulling3.8s
-[2026-12-12T09:53:03.657Z] 
-[2026-12-12T09:53:03.745Z]  - Image rabbitmq:3-management-alpine Pulling3.9s
-[2026-12-12T09:53:03.845Z]  - Image rabbitmq:3-management-alpine Pulling4.0s
-[2026-12-12T09:53:03.945Z]  - Image rabbitmq:3-management-alpine Pulling4.1s
-[2026-12-12T09:53:04.044Z]  - Image rabbitmq:3-management-alpine Pulling4.2s
-[2026-12-12T09:53:04.054Z] 
-[2026-12-12T09:53:04.144Z]  - Image rabbitmq:3-management-alpine Pulling4.3s
-[2026-12-12T09:53:04.166Z] 
-[2026-12-12T09:53:04.244Z]  - Image rabbitmq:3-management-alpine Pulling4.4s
-[2026-12-12T09:53:04.268Z] 
-[2026-12-12T09:53:04.345Z] [+] up 0/11
- - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀] Pulling4.5s
-[2026-12-12T09:53:04.362Z] 
-[2026-12-12T09:53:04.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀] Pulling4.6s
-[2026-12-12T09:53:04.457Z] 
-[2026-12-12T09:53:04.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀] Pulling4.7s
-[2026-12-12T09:53:04.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀] Pulling4.8s
-[2026-12-12T09:53:04.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀] Pulling4.9s
-[2026-12-12T09:53:04.759Z] 
-[2026-12-12T09:53:04.849Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀] Pulling5.0s
-[2026-12-12T09:53:04.865Z] 
-[2026-12-12T09:53:04.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀] Pulling5.1s
-[2026-12-12T09:53:04.957Z] 
-[2026-12-12T09:53:05.044Z] [+] up 1/11
- - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀] Pulling5.2s
-[2026-12-12T09:53:05.065Z] 
-[2026-12-12T09:53:05.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀] Pulling5.3s
-[2026-12-12T09:53:05.160Z] 
-[2026-12-12T09:53:05.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀] Pulling5.4s
-[2026-12-12T09:53:05.345Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀] Pulling5.5s
-[2026-12-12T09:53:05.364Z] 
-[2026-12-12T09:53:05.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀] Pulling5.6s
-[2026-12-12T09:53:05.457Z] 
-[2026-12-12T09:53:05.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀] Pulling5.7s
-[2026-12-12T09:53:05.569Z] 
-[2026-12-12T09:53:05.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀] Pulling5.8s
-[2026-12-12T09:53:05.661Z] 
-[2026-12-12T09:53:05.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀] Pulling5.9s
-[2026-12-12T09:53:05.753Z] 
-[2026-12-12T09:53:05.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⣿⠀⠀⠀⣄] Pulling6.0s
-[2026-12-12T09:53:05.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⠀⠀⣿⠀⠀⠀⣄] Pulling6.1s
-[2026-12-12T09:53:05.954Z] 
-[2026-12-12T09:53:06.044Z] [+] up 2/11
- - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣄] Pulling6.2s
-[2026-12-12T09:53:06.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣄] Pulling6.3s
-[2026-12-12T09:53:06.163Z] 
-[2026-12-12T09:53:06.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣷] Pulling6.4s
-[2026-12-12T09:53:06.263Z] 
-[2026-12-12T09:53:06.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣷] Pulling6.5s
-[2026-12-12T09:53:06.357Z] 
-[2026-12-12T09:53:06.445Z] [+] up 3/11
- - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling6.6s
-[2026-12-12T09:53:06.465Z] 
-[2026-12-12T09:53:06.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling6.7s
-[2026-12-12T09:53:06.558Z] 
-[2026-12-12T09:53:06.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling6.8s
-[2026-12-12T09:53:06.653Z] 
-[2026-12-12T09:53:06.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling6.9s
-[2026-12-12T09:53:06.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling7.0s
-[2026-12-12T09:53:06.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling7.1s
-[2026-12-12T09:53:07.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling7.2s
-[2026-12-12T09:53:07.062Z] 
-[2026-12-12T09:53:07.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling7.3s
-[2026-12-12T09:53:07.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling7.4s
-[2026-12-12T09:53:07.345Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling7.5s
-[2026-12-12T09:53:07.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling7.6s
-[2026-12-12T09:53:07.454Z] 
-[2026-12-12T09:53:07.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling7.7s
-[2026-12-12T09:53:07.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling7.8s
-[2026-12-12T09:53:07.658Z] 
-[2026-12-12T09:53:07.745Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling7.9s
-[2026-12-12T09:53:07.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling8.0s
-[2026-12-12T09:53:07.945Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling8.1s
-[2026-12-12T09:53:08.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling8.2s
-[2026-12-12T09:53:08.068Z] 
-[2026-12-12T09:53:08.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling8.3s
-[2026-12-12T09:53:08.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling8.4s
-[2026-12-12T09:53:08.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling8.5s
-[2026-12-12T09:53:08.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling8.6s
-[2026-12-12T09:53:08.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling8.7s
-[2026-12-12T09:53:08.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling8.8s
-[2026-12-12T09:53:08.659Z] 
-[2026-12-12T09:53:08.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling8.9s
-[2026-12-12T09:53:08.752Z] 
-[2026-12-12T09:53:08.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling9.0s
-[2026-12-12T09:53:08.863Z] 
-[2026-12-12T09:53:08.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling9.1s
-[2026-12-12T09:53:08.958Z] 
-[2026-12-12T09:53:09.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling9.2s
-[2026-12-12T09:53:09.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling9.3s
-[2026-12-12T09:53:09.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling9.4s
-[2026-12-12T09:53:09.345Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling9.5s
-[2026-12-12T09:53:09.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⠀⣿⠀⠀⠀⣿] Pulling9.6s
-[2026-12-12T09:53:09.462Z] 
-[2026-12-12T09:53:09.545Z] [+] up 4/11
- - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⠀⠀⣿] Pulling9.7s
-[2026-12-12T09:53:09.555Z] 
-[2026-12-12T09:53:09.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⠀⠀⣿] Pulling9.8s
-[2026-12-12T09:53:09.664Z] 
-[2026-12-12T09:53:09.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⠀⠀⣿] Pulling9.9s
-[2026-12-12T09:53:09.759Z] 
-[2026-12-12T09:53:09.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⠀⠀⣿] Pulling10.0s
-[2026-12-12T09:53:09.945Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⠀⠀⣿] Pulling10.1s
-[2026-12-12T09:53:09.963Z] 
-[2026-12-12T09:53:10.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⠀⠀⣿] Pulling10.2s
-[2026-12-12T09:53:10.057Z] 
-[2026-12-12T09:53:10.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⠀⠀⣿] Pulling10.3s
-[2026-12-12T09:53:10.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⠀⠀⣿] Pulling10.4s
-[2026-12-12T09:53:10.261Z] 
-[2026-12-12T09:53:10.345Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⠀⠀⣿] Pulling10.5s
-[2026-12-12T09:53:10.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⠀⠀⣿] Pulling10.6s
-[2026-12-12T09:53:10.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⠀⠀⣿] Pulling10.7s
-[2026-12-12T09:53:10.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling10.8s
-[2026-12-12T09:53:10.659Z] 
-[2026-12-12T09:53:10.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling10.9s
-[2026-12-12T09:53:10.753Z] 
-[2026-12-12T09:53:10.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling11.0s
-[2026-12-12T09:53:10.861Z] 
-[2026-12-12T09:53:10.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling11.1s
-[2026-12-12T09:53:10.955Z] 
-[2026-12-12T09:53:11.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling11.2s
-[2026-12-12T09:53:11.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling11.3s
-[2026-12-12T09:53:11.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling11.4s
-[2026-12-12T09:53:11.262Z] 
-[2026-12-12T09:53:11.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling11.5s
-[2026-12-12T09:53:11.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling11.6s
-[2026-12-12T09:53:11.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling11.7s
-[2026-12-12T09:53:11.646Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling11.8s
-[2026-12-12T09:53:11.668Z] 
-[2026-12-12T09:53:11.745Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling11.9s
-[2026-12-12T09:53:11.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling12.0s
-[2026-12-12T09:53:11.855Z] 
-[2026-12-12T09:53:11.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling12.1s
-[2026-12-12T09:53:12.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling12.2s
-[2026-12-12T09:53:12.061Z] 
-[2026-12-12T09:53:12.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling12.3s
-[2026-12-12T09:53:12.155Z] 
-[2026-12-12T09:53:12.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling12.4s
-[2026-12-12T09:53:12.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling12.5s
-[2026-12-12T09:53:12.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling12.6s
-[2026-12-12T09:53:12.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling12.7s
-[2026-12-12T09:53:12.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling12.8s
-[2026-12-12T09:53:12.658Z] 
-[2026-12-12T09:53:12.745Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling12.9s
-[2026-12-12T09:53:12.768Z] 
-[2026-12-12T09:53:12.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling13.0s
-[2026-12-12T09:53:12.945Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling13.1s
-[2026-12-12T09:53:13.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling13.2s
-[2026-12-12T09:53:13.053Z] 
-[2026-12-12T09:53:13.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling13.3s
-[2026-12-12T09:53:13.165Z] 
-[2026-12-12T09:53:13.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling13.4s
-[2026-12-12T09:53:13.345Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling13.5s
-[2026-12-12T09:53:13.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling13.6s
-[2026-12-12T09:53:13.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling13.7s
-[2026-12-12T09:53:13.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling13.8s
-[2026-12-12T09:53:13.745Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling13.9s
-[2026-12-12T09:53:13.765Z] 
-[2026-12-12T09:53:13.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling14.0s
-[2026-12-12T09:53:13.945Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling14.1s
-[2026-12-12T09:53:13.954Z] 
-[2026-12-12T09:53:14.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling14.2s
-[2026-12-12T09:53:14.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling14.3s
-[2026-12-12T09:53:14.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling14.4s
-[2026-12-12T09:53:14.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling14.5s
-[2026-12-12T09:53:14.358Z] 
-[2026-12-12T09:53:14.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling14.6s
-[2026-12-12T09:53:14.453Z] 
-[2026-12-12T09:53:14.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling14.7s
-[2026-12-12T09:53:14.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling14.8s
-[2026-12-12T09:53:14.745Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling14.9s
-[2026-12-12T09:53:14.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling15.0s
-[2026-12-12T09:53:14.859Z] 
-[2026-12-12T09:53:14.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling15.1s
-[2026-12-12T09:53:15.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling15.2s
-[2026-12-12T09:53:15.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling15.3s
-[2026-12-12T09:53:15.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling15.4s
-[2026-12-12T09:53:15.261Z] 
-[2026-12-12T09:53:15.345Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling15.5s
-[2026-12-12T09:53:15.355Z] 
-[2026-12-12T09:53:15.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling15.6s
-[2026-12-12T09:53:15.464Z] 
-[2026-12-12T09:53:15.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling15.7s
-[2026-12-12T09:53:15.558Z] 
-[2026-12-12T09:53:15.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling15.8s
-[2026-12-12T09:53:15.670Z] 
-[2026-12-12T09:53:15.745Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling15.9s
-[2026-12-12T09:53:15.764Z] 
-[2026-12-12T09:53:15.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling16.0s
-[2026-12-12T09:53:15.868Z] 
-[2026-12-12T09:53:15.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling16.1s
-[2026-12-12T09:53:15.960Z] 
-[2026-12-12T09:53:16.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling16.2s
-[2026-12-12T09:53:16.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling16.3s
-[2026-12-12T09:53:16.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling16.4s
-[2026-12-12T09:53:16.253Z] 
-[2026-12-12T09:53:16.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling16.5s
-[2026-12-12T09:53:16.362Z] 
-[2026-12-12T09:53:16.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⡀⠀⣿] Pulling16.6s
-[2026-12-12T09:53:16.455Z] 
-[2026-12-12T09:53:16.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⠀⣿] Pulling16.7s
-[2026-12-12T09:53:16.563Z] 
-[2026-12-12T09:53:16.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⠀⣿] Pulling16.8s
-[2026-12-12T09:53:16.656Z] 
-[2026-12-12T09:53:16.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling16.9s
-[2026-12-12T09:53:16.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling17.0s
-[2026-12-12T09:53:16.859Z] 
-[2026-12-12T09:53:16.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling17.1s
-[2026-12-12T09:53:17.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling17.2s
-[2026-12-12T09:53:17.064Z] 
-[2026-12-12T09:53:17.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling17.3s
-[2026-12-12T09:53:17.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling17.4s
-[2026-12-12T09:53:17.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling17.5s
-[2026-12-12T09:53:17.364Z] 
-[2026-12-12T09:53:17.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling17.6s
-[2026-12-12T09:53:17.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling17.7s
-[2026-12-12T09:53:17.568Z] 
-[2026-12-12T09:53:17.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling17.8s
-[2026-12-12T09:53:17.664Z] 
-[2026-12-12T09:53:17.745Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling17.9s
-[2026-12-12T09:53:17.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling18.0s
-[2026-12-12T09:53:17.945Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling18.1s
-[2026-12-12T09:53:18.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling18.2s
-[2026-12-12T09:53:18.067Z] 
-[2026-12-12T09:53:18.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling18.3s
-[2026-12-12T09:53:18.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling18.4s
-[2026-12-12T09:53:18.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling18.5s
-[2026-12-12T09:53:18.360Z] 
-[2026-12-12T09:53:18.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling18.6s
-[2026-12-12T09:53:18.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling18.7s
-[2026-12-12T09:53:18.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling18.8s
-[2026-12-12T09:53:18.745Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling18.9s
-[2026-12-12T09:53:18.760Z] 
-[2026-12-12T09:53:18.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling19.0s
-[2026-12-12T09:53:18.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling19.1s
-[2026-12-12T09:53:18.962Z] 
-[2026-12-12T09:53:19.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling19.2s
-[2026-12-12T09:53:19.057Z] 
-[2026-12-12T09:53:19.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling19.3s
-[2026-12-12T09:53:19.164Z] 
-[2026-12-12T09:53:19.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling19.4s
-[2026-12-12T09:53:19.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling19.5s
-[2026-12-12T09:53:19.366Z] 
-[2026-12-12T09:53:19.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling19.6s
-[2026-12-12T09:53:19.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling19.7s
-[2026-12-12T09:53:19.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling19.8s
-[2026-12-12T09:53:19.668Z] 
-[2026-12-12T09:53:19.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling19.9s
-[2026-12-12T09:53:19.762Z] 
-[2026-12-12T09:53:19.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling20.0s
-[2026-12-12T09:53:19.867Z] 
-[2026-12-12T09:53:19.945Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling20.1s
-[2026-12-12T09:53:20.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling20.2s
-[2026-12-12T09:53:20.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling20.3s
-[2026-12-12T09:53:20.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling20.4s
-[2026-12-12T09:53:20.268Z] 
-[2026-12-12T09:53:20.346Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling20.5s
-[2026-12-12T09:53:20.364Z] 
-[2026-12-12T09:53:20.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling20.6s
-[2026-12-12T09:53:20.456Z] 
-[2026-12-12T09:53:20.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling20.7s
-[2026-12-12T09:53:20.568Z] 
-[2026-12-12T09:53:20.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling20.8s
-[2026-12-12T09:53:20.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling20.9s
-[2026-12-12T09:53:20.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling21.0s
-[2026-12-12T09:53:20.948Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling21.1s
-[2026-12-12T09:53:21.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling21.2s
-[2026-12-12T09:53:21.068Z] 
-[2026-12-12T09:53:21.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling21.3s
-[2026-12-12T09:53:21.163Z] 
-[2026-12-12T09:53:21.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling21.4s
-[2026-12-12T09:53:21.255Z] 
-[2026-12-12T09:53:21.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling21.5s
-[2026-12-12T09:53:21.363Z] 
-[2026-12-12T09:53:21.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling21.6s
-[2026-12-12T09:53:21.455Z] 
-[2026-12-12T09:53:21.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling21.7s
-[2026-12-12T09:53:21.567Z] 
-[2026-12-12T09:53:21.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling21.8s
-[2026-12-12T09:53:21.653Z] 
-[2026-12-12T09:53:21.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling21.9s
-[2026-12-12T09:53:21.761Z] 
-[2026-12-12T09:53:21.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling22.0s
-[2026-12-12T09:53:21.854Z] 
-[2026-12-12T09:53:21.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling22.1s
-[2026-12-12T09:53:21.964Z] 
-[2026-12-12T09:53:22.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling22.2s
-[2026-12-12T09:53:22.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣀⡀⣿] Pulling22.3s
-[2026-12-12T09:53:22.162Z] 
-[2026-12-12T09:53:22.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling22.4s
-[2026-12-12T09:53:22.253Z] 
-[2026-12-12T09:53:22.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling22.5s
-[2026-12-12T09:53:22.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling22.6s
-[2026-12-12T09:53:22.455Z] 
-[2026-12-12T09:53:22.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling22.7s
-[2026-12-12T09:53:22.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling22.8s
-[2026-12-12T09:53:22.658Z] 
-[2026-12-12T09:53:22.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling22.9s
-[2026-12-12T09:53:22.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling23.0s
-[2026-12-12T09:53:22.858Z] 
-[2026-12-12T09:53:22.943Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling23.1s
-[2026-12-12T09:53:22.966Z] 
-[2026-12-12T09:53:23.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling23.2s
-[2026-12-12T09:53:23.058Z] 
-[2026-12-12T09:53:23.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling23.3s
-[2026-12-12T09:53:23.168Z] 
-[2026-12-12T09:53:23.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling23.4s
-[2026-12-12T09:53:23.260Z] 
-[2026-12-12T09:53:23.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling23.5s
-[2026-12-12T09:53:23.353Z] 
-[2026-12-12T09:53:23.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling23.6s
-[2026-12-12T09:53:23.463Z] 
-[2026-12-12T09:53:23.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⠀⣄⡀⣿] Pulling23.7s
-[2026-12-12T09:53:23.555Z] 
-[2026-12-12T09:53:23.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling23.8s
-[2026-12-12T09:53:23.662Z] 
-[2026-12-12T09:53:23.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling23.9s
-[2026-12-12T09:53:23.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling24.0s
-[2026-12-12T09:53:23.865Z] 
-[2026-12-12T09:53:23.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling24.1s
-[2026-12-12T09:53:24.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling24.2s
-[2026-12-12T09:53:24.052Z] 
-[2026-12-12T09:53:24.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling24.3s
-[2026-12-12T09:53:24.162Z] 
-[2026-12-12T09:53:24.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling24.4s
-[2026-12-12T09:53:24.254Z] 
-[2026-12-12T09:53:24.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling24.5s
-[2026-12-12T09:53:24.363Z] 
-[2026-12-12T09:53:24.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling24.6s
-[2026-12-12T09:53:24.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling24.7s
-[2026-12-12T09:53:24.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling24.8s
-[2026-12-12T09:53:24.747Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⡀⣿] Pulling24.9s
-[2026-12-12T09:53:24.769Z] 
-[2026-12-12T09:53:24.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⣀⣿] Pulling25.0s
-[2026-12-12T09:53:24.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⣀⣿] Pulling25.1s
-[2026-12-12T09:53:24.954Z] 
-[2026-12-12T09:53:25.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⣀⣿] Pulling25.2s
-[2026-12-12T09:53:25.062Z] 
-[2026-12-12T09:53:25.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣤⣀⣿] Pulling25.3s
-[2026-12-12T09:53:25.156Z] 
-[2026-12-12T09:53:25.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣦⣀⣿] Pulling25.4s
-[2026-12-12T09:53:25.264Z] 
-[2026-12-12T09:53:25.346Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣦⣀⣿] Pulling25.5s
-[2026-12-12T09:53:25.358Z] 
-[2026-12-12T09:53:25.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣦⣀⣿] Pulling25.6s
-[2026-12-12T09:53:25.466Z] 
-[2026-12-12T09:53:25.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣦⣀⣿] Pulling25.7s
-[2026-12-12T09:53:25.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣦⣀⣿] Pulling25.8s
-[2026-12-12T09:53:25.653Z] 
-[2026-12-12T09:53:25.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣦⣀⣿] Pulling25.9s
-[2026-12-12T09:53:25.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣦⣀⣿] Pulling26.0s
-[2026-12-12T09:53:25.866Z] 
-[2026-12-12T09:53:25.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣦⣀⣿] Pulling26.1s
-[2026-12-12T09:53:25.959Z] 
-[2026-12-12T09:53:26.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣦⣀⣿] Pulling26.2s
-[2026-12-12T09:53:26.068Z] 
-[2026-12-12T09:53:26.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣦⣀⣿] Pulling26.3s
-[2026-12-12T09:53:26.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣦⣀⣿] Pulling26.4s
-[2026-12-12T09:53:26.254Z] 
-[2026-12-12T09:53:26.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣶⣀⣿] Pulling26.5s
-[2026-12-12T09:53:26.363Z] 
-[2026-12-12T09:53:26.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣀⣶⣀⣿] Pulling26.6s
-[2026-12-12T09:53:26.456Z] 
-[2026-12-12T09:53:26.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣶⣀⣿] Pulling26.7s
-[2026-12-12T09:53:26.563Z] 
-[2026-12-12T09:53:26.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣶⣀⣿] Pulling26.8s
-[2026-12-12T09:53:26.666Z] 
-[2026-12-12T09:53:26.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣶⣀⣿] Pulling26.9s
-[2026-12-12T09:53:26.759Z] 
-[2026-12-12T09:53:26.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣶⣀⣿] Pulling27.0s
-[2026-12-12T09:53:26.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣶⣀⣿] Pulling27.1s
-[2026-12-12T09:53:26.961Z] 
-[2026-12-12T09:53:27.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣶⣀⣿] Pulling27.2s
-[2026-12-12T09:53:27.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣶⣀⣿] Pulling27.3s
-[2026-12-12T09:53:27.155Z] 
-[2026-12-12T09:53:27.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣶⣀⣿] Pulling27.4s
-[2026-12-12T09:53:27.343Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣶⣀⣿] Pulling27.5s
-[2026-12-12T09:53:27.357Z] 
-[2026-12-12T09:53:27.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣶⣀⣿] Pulling27.6s
-[2026-12-12T09:53:27.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣷⣀⣿] Pulling27.7s
-[2026-12-12T09:53:27.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣷⣀⣿] Pulling27.8s
-[2026-12-12T09:53:27.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣷⣀⣿] Pulling27.9s
-[2026-12-12T09:53:27.759Z] 
-[2026-12-12T09:53:27.844Z] [+] up 5/11
- - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣿⣀⣿] Pulling28.0s
-[2026-12-12T09:53:27.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣿⣀⣿] Pulling28.1s
-[2026-12-12T09:53:27.960Z] 
-[2026-12-12T09:53:28.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣿⣀⣿] Pulling28.2s
-[2026-12-12T09:53:28.068Z] 
-[2026-12-12T09:53:28.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⠀⣿⣿⣿⣤⣿⣀⣿] Pulling28.3s
-[2026-12-12T09:53:28.161Z] 
-[2026-12-12T09:53:28.244Z] [+] up 6/11
- - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣤⣿⣀⣿] Pulling28.4s
-[2026-12-12T09:53:28.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣤⣿⣀⣿] Pulling28.5s
-[2026-12-12T09:53:28.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣤⣿⣄⣿] Pulling28.6s
-[2026-12-12T09:53:28.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling28.7s
-[2026-12-12T09:53:28.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling28.8s
-[2026-12-12T09:53:28.654Z] 
-[2026-12-12T09:53:28.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling28.9s
-[2026-12-12T09:53:28.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling29.0s
-[2026-12-12T09:53:28.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling29.1s
-[2026-12-12T09:53:29.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling29.2s
-[2026-12-12T09:53:29.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling29.3s
-[2026-12-12T09:53:29.159Z] 
-[2026-12-12T09:53:29.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling29.4s
-[2026-12-12T09:53:29.254Z] 
-[2026-12-12T09:53:29.345Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling29.5s
-[2026-12-12T09:53:29.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling29.6s
-[2026-12-12T09:53:29.454Z] 
-[2026-12-12T09:53:29.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling29.7s
-[2026-12-12T09:53:29.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling29.8s
-[2026-12-12T09:53:29.660Z] 
-[2026-12-12T09:53:29.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling29.9s
-[2026-12-12T09:53:29.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling30.0s
-[2026-12-12T09:53:29.860Z] 
-[2026-12-12T09:53:29.945Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling30.1s
-[2026-12-12T09:53:30.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling30.2s
-[2026-12-12T09:53:30.060Z] 
-[2026-12-12T09:53:30.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling30.3s
-[2026-12-12T09:53:30.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling30.4s
-[2026-12-12T09:53:30.345Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling30.5s
-[2026-12-12T09:53:30.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling30.6s
-[2026-12-12T09:53:30.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling30.7s
-[2026-12-12T09:53:30.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling30.8s
-[2026-12-12T09:53:30.745Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling30.9s
-[2026-12-12T09:53:30.768Z] 
-[2026-12-12T09:53:30.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling31.0s
-[2026-12-12T09:53:30.861Z] 
-[2026-12-12T09:53:30.945Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling31.1s
-[2026-12-12T09:53:30.953Z] 
-[2026-12-12T09:53:31.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling31.2s
-[2026-12-12T09:53:31.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling31.3s
-[2026-12-12T09:53:31.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling31.4s
-[2026-12-12T09:53:31.346Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling31.5s
-[2026-12-12T09:53:31.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling31.6s
-[2026-12-12T09:53:31.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling31.7s
-[2026-12-12T09:53:31.562Z] 
-[2026-12-12T09:53:31.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling31.8s
-[2026-12-12T09:53:31.668Z] 
-[2026-12-12T09:53:31.745Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling31.9s
-[2026-12-12T09:53:31.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling32.0s
-[2026-12-12T09:53:31.945Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling32.1s
-[2026-12-12T09:53:32.046Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling32.2s
-[2026-12-12T09:53:32.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling32.3s
-[2026-12-12T09:53:32.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling32.4s
-[2026-12-12T09:53:32.264Z] 
-[2026-12-12T09:53:32.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling32.5s
-[2026-12-12T09:53:32.365Z] 
-[2026-12-12T09:53:32.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling32.6s
-[2026-12-12T09:53:32.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling32.7s
-[2026-12-12T09:53:32.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling32.8s
-[2026-12-12T09:53:32.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling32.9s
-[2026-12-12T09:53:32.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣶⣿⣄⣿] Pulling33.0s
-[2026-12-12T09:53:32.860Z] 
-[2026-12-12T09:53:32.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling33.1s
-[2026-12-12T09:53:32.952Z] 
-[2026-12-12T09:53:33.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling33.2s
-[2026-12-12T09:53:33.060Z] 
-[2026-12-12T09:53:33.145Z] [+] up 7/11
- - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling33.3s
-[2026-12-12T09:53:33.154Z] 
-[2026-12-12T09:53:33.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling33.4s
-[2026-12-12T09:53:33.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling33.5s
-[2026-12-12T09:53:33.362Z] 
-[2026-12-12T09:53:33.444Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling33.6s
-[2026-12-12T09:53:33.455Z] 
-[2026-12-12T09:53:33.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling33.7s
-[2026-12-12T09:53:33.565Z] 
-[2026-12-12T09:53:33.644Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling33.8s
-[2026-12-12T09:53:33.657Z] 
-[2026-12-12T09:53:33.745Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling33.9s
-[2026-12-12T09:53:33.763Z] 
-[2026-12-12T09:53:33.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling34.0s
-[2026-12-12T09:53:33.857Z] 
-[2026-12-12T09:53:33.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling34.1s
-[2026-12-12T09:53:34.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling34.2s
-[2026-12-12T09:53:34.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling34.3s
-[2026-12-12T09:53:34.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling34.4s
-[2026-12-12T09:53:34.264Z] 
-[2026-12-12T09:53:34.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling34.5s
-[2026-12-12T09:53:34.358Z] 
-[2026-12-12T09:53:34.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling34.6s
-[2026-12-12T09:53:34.544Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling34.7s
-[2026-12-12T09:53:34.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling34.8s
-[2026-12-12T09:53:34.655Z] 
-[2026-12-12T09:53:34.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling34.9s
-[2026-12-12T09:53:34.845Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling35.0s
-[2026-12-12T09:53:34.861Z] 
-[2026-12-12T09:53:34.945Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling35.1s
-[2026-12-12T09:53:35.045Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling35.2s
-[2026-12-12T09:53:35.067Z] 
-[2026-12-12T09:53:35.145Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling35.3s
-[2026-12-12T09:53:35.245Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling35.4s
-[2026-12-12T09:53:35.344Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling35.5s
-[2026-12-12T09:53:35.362Z] 
-[2026-12-12T09:53:35.445Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling35.6s
-[2026-12-12T09:53:35.456Z] 
-[2026-12-12T09:53:35.545Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling35.7s
-[2026-12-12T09:53:35.645Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling35.8s
-[2026-12-12T09:53:35.744Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling35.9s
-[2026-12-12T09:53:35.767Z] 
-[2026-12-12T09:53:35.844Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling36.0s
-[2026-12-12T09:53:35.944Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣄⣿] Pulling36.1s
-[2026-12-12T09:53:35.953Z] 
-[2026-12-12T09:53:36.044Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling36.2s
-[2026-12-12T09:53:36.144Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling36.3s
-[2026-12-12T09:53:36.244Z]  - Image rabbitmq:3-management-alpine [⠀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling36.4s
-[2026-12-12T09:53:36.263Z] 
-[2026-12-12T09:53:36.344Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling36.5s
-[2026-12-12T09:53:36.356Z] 
-[2026-12-12T09:53:36.444Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling36.6s
-[2026-12-12T09:53:36.544Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling36.7s
-[2026-12-12T09:53:36.557Z] 
-[2026-12-12T09:53:36.645Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling36.8s
-[2026-12-12T09:53:36.745Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling36.9s
-[2026-12-12T09:53:36.844Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling37.0s
-[2026-12-12T09:53:36.859Z] 
-[2026-12-12T09:53:36.945Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling37.1s
-[2026-12-12T09:53:37.045Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling37.2s
-[2026-12-12T09:53:37.145Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling37.3s
-[2026-12-12T09:53:37.246Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling37.4s
-[2026-12-12T09:53:37.344Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling37.5s
-[2026-12-12T09:53:37.364Z] 
-[2026-12-12T09:53:37.445Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling37.6s
-[2026-12-12T09:53:37.460Z] 
-[2026-12-12T09:53:37.544Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling37.7s
-[2026-12-12T09:53:37.560Z] 
-[2026-12-12T09:53:37.645Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling37.8s
-[2026-12-12T09:53:37.745Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling37.9s
-[2026-12-12T09:53:37.844Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling38.0s
-[2026-12-12T09:53:37.944Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling38.1s
-[2026-12-12T09:53:38.044Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling38.2s
-[2026-12-12T09:53:38.144Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling38.3s
-[2026-12-12T09:53:38.245Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling38.4s
-[2026-12-12T09:53:38.345Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling38.5s
-[2026-12-12T09:53:38.361Z] 
-[2026-12-12T09:53:38.445Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling38.6s
-[2026-12-12T09:53:38.545Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling38.7s
-[2026-12-12T09:53:38.562Z] 
-[2026-12-12T09:53:38.645Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling38.8s
-[2026-12-12T09:53:38.745Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling38.9s
-[2026-12-12T09:53:38.764Z] 
-[2026-12-12T09:53:38.844Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling39.0s
-[2026-12-12T09:53:38.944Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling39.1s
-[2026-12-12T09:53:38.958Z] 
-[2026-12-12T09:53:39.044Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling39.2s
-[2026-12-12T09:53:39.068Z] 
-[2026-12-12T09:53:39.144Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling39.3s
-[2026-12-12T09:53:39.160Z] 
-[2026-12-12T09:53:39.244Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling39.4s
-[2026-12-12T09:53:39.345Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling39.5s
-[2026-12-12T09:53:39.364Z] 
-[2026-12-12T09:53:39.445Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling39.6s
-[2026-12-12T09:53:39.545Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling39.7s
-[2026-12-12T09:53:39.644Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling39.8s
-[2026-12-12T09:53:39.664Z] 
-[2026-12-12T09:53:39.744Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling39.9s
-[2026-12-12T09:53:39.757Z] 
-[2026-12-12T09:53:39.844Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling40.0s
-[2026-12-12T09:53:39.868Z] 
-[2026-12-12T09:53:39.944Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling40.1s
-[2026-12-12T09:53:39.961Z] 
-[2026-12-12T09:53:40.044Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling40.2s
-[2026-12-12T09:53:40.145Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling40.3s
-[2026-12-12T09:53:40.167Z] 
-[2026-12-12T09:53:40.245Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling40.4s
-[2026-12-12T09:53:40.345Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling40.5s
-[2026-12-12T09:53:40.445Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling40.6s
-[2026-12-12T09:53:40.544Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling40.7s
-[2026-12-12T09:53:40.644Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling40.8s
-[2026-12-12T09:53:40.745Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling40.9s
-[2026-12-12T09:53:40.762Z] 
-[2026-12-12T09:53:40.845Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling41.0s
-[2026-12-12T09:53:40.856Z] 
-[2026-12-12T09:53:40.944Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling41.1s
-[2026-12-12T09:53:40.964Z] 
-[2026-12-12T09:53:41.045Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling41.2s
-[2026-12-12T09:53:41.144Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling41.3s
-[2026-12-12T09:53:41.245Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling41.4s
-[2026-12-12T09:53:41.263Z] 
-[2026-12-12T09:53:41.344Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling41.5s
-[2026-12-12T09:53:41.444Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling41.6s
-[2026-12-12T09:53:41.453Z] 
-[2026-12-12T09:53:41.544Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling41.7s
-[2026-12-12T09:53:41.560Z] 
-[2026-12-12T09:53:41.644Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling41.8s
-[2026-12-12T09:53:41.744Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling41.9s
-[2026-12-12T09:53:41.844Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿] Pulling42.0s
-[2026-12-12T09:53:41.944Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 42.1s
-[2026-12-12T09:53:42.044Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 42.2s
-[2026-12-12T09:53:42.061Z] 
-[2026-12-12T09:53:42.144Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 42.3s
-[2026-12-12T09:53:42.244Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 42.4s
-[2026-12-12T09:53:42.263Z] 
-[2026-12-12T09:53:42.344Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 42.5s
-[2026-12-12T09:53:42.353Z] 
-[2026-12-12T09:53:42.444Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 42.6s
-[2026-12-12T09:53:42.544Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 42.7s
-[2026-12-12T09:53:42.553Z] 
-[2026-12-12T09:53:42.645Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 42.8s
-[2026-12-12T09:53:42.662Z] 
-[2026-12-12T09:53:42.744Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 42.9s
-[2026-12-12T09:53:42.755Z] 
-[2026-12-12T09:53:42.844Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 43.0s
-[2026-12-12T09:53:42.945Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 43.1s
-[2026-12-12T09:53:43.044Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 43.2s
-[2026-12-12T09:53:43.063Z] 
-[2026-12-12T09:53:43.144Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 43.3s
-[2026-12-12T09:53:43.244Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 43.4s
-[2026-12-12T09:53:43.345Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 43.5s
-[2026-12-12T09:53:43.445Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 43.6s
-[2026-12-12T09:53:43.456Z] 
-[2026-12-12T09:53:43.544Z]  - Image rabbitmq:3-management-alpine [⡀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 43.7s
-[2026-12-12T09:53:43.565Z] 
-[2026-12-12T09:53:43.643Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 43.8s
-[2026-12-12T09:53:43.658Z] 
-[2026-12-12T09:53:43.744Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 43.9s
-[2026-12-12T09:53:43.844Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 44.0s
-[2026-12-12T09:53:43.861Z] 
-[2026-12-12T09:53:43.944Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 44.1s
-[2026-12-12T09:53:43.953Z] 
-[2026-12-12T09:53:44.044Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 44.2s
-[2026-12-12T09:53:44.062Z] 
-[2026-12-12T09:53:44.144Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 44.3s
-[2026-12-12T09:53:44.155Z] 
-[2026-12-12T09:53:44.244Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 44.4s
-[2026-12-12T09:53:44.345Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 44.5s
-[2026-12-12T09:53:44.359Z] 
-[2026-12-12T09:53:44.445Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 44.6s
-[2026-12-12T09:53:44.454Z] 
-[2026-12-12T09:53:44.545Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 44.7s
-[2026-12-12T09:53:44.645Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 44.8s
-[2026-12-12T09:53:44.745Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 44.9s
-[2026-12-12T09:53:44.845Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 45.0s
-[2026-12-12T09:53:44.945Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 45.1s
-[2026-12-12T09:53:45.044Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 45.2s
-[2026-12-12T09:53:45.145Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 45.3s
-[2026-12-12T09:53:45.165Z] 
-[2026-12-12T09:53:45.244Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 45.4s
-[2026-12-12T09:53:45.344Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 45.5s
-[2026-12-12T09:53:45.365Z] 
-[2026-12-12T09:53:45.444Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 45.6s
-[2026-12-12T09:53:45.457Z] 
-[2026-12-12T09:53:45.543Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 45.7s
-[2026-12-12T09:53:45.565Z] 
-[2026-12-12T09:53:45.644Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣤⣿]                 Pulling 45.8s
-[2026-12-12T09:53:45.744Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 45.9s
-[2026-12-12T09:53:45.765Z] 
-[2026-12-12T09:53:45.844Z]  - Image rabbitmq:3-management-alpine [⣀⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 46.0s
-[2026-12-12T09:53:45.858Z] 
-[2026-12-12T09:53:45.944Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 46.1s
-[2026-12-12T09:53:45.966Z] 
-[2026-12-12T09:53:46.044Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 46.2s
-[2026-12-12T09:53:46.059Z] 
-[2026-12-12T09:53:46.144Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 46.3s
-[2026-12-12T09:53:46.167Z] 
-[2026-12-12T09:53:46.244Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 46.4s
-[2026-12-12T09:53:46.260Z] 
-[2026-12-12T09:53:46.344Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 46.5s
-[2026-12-12T09:53:46.353Z] 
-[2026-12-12T09:53:46.445Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 46.6s
-[2026-12-12T09:53:46.461Z] 
-[2026-12-12T09:53:46.544Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 46.7s
-[2026-12-12T09:53:46.644Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 46.8s
-[2026-12-12T09:53:46.663Z] 
-[2026-12-12T09:53:46.744Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 46.9s
-[2026-12-12T09:53:46.844Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 47.0s
-[2026-12-12T09:53:46.866Z] 
-[2026-12-12T09:53:46.945Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 47.1s
-[2026-12-12T09:53:46.963Z] 
-[2026-12-12T09:53:47.044Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 47.2s
-[2026-12-12T09:53:47.067Z] 
-[2026-12-12T09:53:47.144Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 47.3s
-[2026-12-12T09:53:47.159Z] 
-[2026-12-12T09:53:47.244Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 47.4s
-[2026-12-12T09:53:47.344Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 47.5s
-[2026-12-12T09:53:47.354Z] 
-[2026-12-12T09:53:47.444Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 47.6s
-[2026-12-12T09:53:47.462Z] 
-[2026-12-12T09:53:47.544Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 47.7s
-[2026-12-12T09:53:47.554Z] 
-[2026-12-12T09:53:47.644Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 47.8s
-[2026-12-12T09:53:47.662Z] 
-[2026-12-12T09:53:47.744Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 47.9s
-[2026-12-12T09:53:47.845Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 48.0s
-[2026-12-12T09:53:47.865Z] 
-[2026-12-12T09:53:47.944Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 48.1s
-[2026-12-12T09:53:47.957Z] 
-[2026-12-12T09:53:48.044Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 48.2s
-[2026-12-12T09:53:48.066Z] 
-[2026-12-12T09:53:48.144Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 48.3s
-[2026-12-12T09:53:48.159Z] 
-[2026-12-12T09:53:48.244Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 48.4s
-[2026-12-12T09:53:48.265Z] 
-[2026-12-12T09:53:48.344Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 48.5s
-[2026-12-12T09:53:48.359Z] 
-[2026-12-12T09:53:48.444Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣦⣿]                 Pulling 48.6s
-[2026-12-12T09:53:48.463Z] 
-[2026-12-12T09:53:48.544Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 48.7s
-[2026-12-12T09:53:48.557Z] 
-[2026-12-12T09:53:48.644Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 48.8s
-[2026-12-12T09:53:48.664Z] 
-[2026-12-12T09:53:48.744Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 48.9s
-[2026-12-12T09:53:48.844Z]  - Image rabbitmq:3-management-alpine [⣄⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 49.0s
-[2026-12-12T09:53:48.864Z] 
-[2026-12-12T09:53:48.944Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 49.1s
-[2026-12-12T09:53:48.957Z] 
-[2026-12-12T09:53:49.044Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 49.2s
-[2026-12-12T09:53:49.065Z] 
-[2026-12-12T09:53:49.144Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 49.3s
-[2026-12-12T09:53:49.157Z] 
-[2026-12-12T09:53:49.244Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 49.4s
-[2026-12-12T09:53:49.265Z] 
-[2026-12-12T09:53:49.344Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 49.5s
-[2026-12-12T09:53:49.444Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 49.6s
-[2026-12-12T09:53:49.466Z] 
-[2026-12-12T09:53:49.544Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 49.7s
-[2026-12-12T09:53:49.645Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 49.8s
-[2026-12-12T09:53:49.653Z] 
-[2026-12-12T09:53:49.745Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 49.9s
-[2026-12-12T09:53:49.762Z] 
-[2026-12-12T09:53:49.844Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 50.0s
-[2026-12-12T09:53:49.856Z] 
-[2026-12-12T09:53:49.944Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 50.1s
-[2026-12-12T09:53:49.964Z] 
-[2026-12-12T09:53:50.044Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 50.2s
-[2026-12-12T09:53:50.145Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 50.3s
-[2026-12-12T09:53:50.245Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 50.4s
-[2026-12-12T09:53:50.344Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 50.5s
-[2026-12-12T09:53:50.368Z] 
-[2026-12-12T09:53:50.445Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 50.6s
-[2026-12-12T09:53:50.544Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 50.7s
-[2026-12-12T09:53:50.564Z] 
-[2026-12-12T09:53:50.644Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 50.8s
-[2026-12-12T09:53:50.659Z] 
-[2026-12-12T09:53:50.745Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 50.9s
-[2026-12-12T09:53:50.845Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 51.0s
-[2026-12-12T09:53:50.945Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 51.1s
-[2026-12-12T09:53:50.957Z] 
-[2026-12-12T09:53:51.045Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 51.2s
-[2026-12-12T09:53:51.144Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 51.3s
-[2026-12-12T09:53:51.244Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 51.4s
-[2026-12-12T09:53:51.253Z] 
-[2026-12-12T09:53:51.344Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 51.5s
-[2026-12-12T09:53:51.361Z] 
-[2026-12-12T09:53:51.444Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 51.6s
-[2026-12-12T09:53:51.544Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 51.7s
-[2026-12-12T09:53:51.556Z] 
-[2026-12-12T09:53:51.644Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 51.8s
-[2026-12-12T09:53:51.744Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 51.9s
-[2026-12-12T09:53:51.759Z] 
-[2026-12-12T09:53:51.844Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 52.0s
-[2026-12-12T09:53:51.867Z] 
-[2026-12-12T09:53:51.944Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 52.1s
-[2026-12-12T09:53:51.959Z] 
-[2026-12-12T09:53:52.044Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 52.2s
-[2026-12-12T09:53:52.053Z] 
-[2026-12-12T09:53:52.144Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣶⣿]                 Pulling 52.3s
-[2026-12-12T09:53:52.161Z] 
-[2026-12-12T09:53:52.244Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 52.4s
-[2026-12-12T09:53:52.263Z] 
-[2026-12-12T09:53:52.344Z]  - Image rabbitmq:3-management-alpine [⣤⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 52.5s
-[2026-12-12T09:53:52.367Z] 
-[2026-12-12T09:53:52.444Z]  - Image rabbitmq:3-management-alpine [⣦⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 52.6s
-[2026-12-12T09:53:52.544Z]  - Image rabbitmq:3-management-alpine [⣦⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 52.7s
-[2026-12-12T09:53:52.644Z]  - Image rabbitmq:3-management-alpine [⣦⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 52.8s
-[2026-12-12T09:53:52.654Z] 
-[2026-12-12T09:53:52.744Z]  - Image rabbitmq:3-management-alpine [⣦⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 52.9s
-[2026-12-12T09:53:52.844Z]  - Image rabbitmq:3-management-alpine [⣦⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 53.0s
-[2026-12-12T09:53:52.865Z] 
-[2026-12-12T09:53:52.945Z]  - Image rabbitmq:3-management-alpine [⣦⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 53.1s
-[2026-12-12T09:53:53.044Z]  - Image rabbitmq:3-management-alpine [⣦⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 53.2s
-[2026-12-12T09:53:53.068Z] 
-[2026-12-12T09:53:53.144Z]  - Image rabbitmq:3-management-alpine [⣦⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 53.3s
-[2026-12-12T09:53:53.161Z] 
-[2026-12-12T09:53:53.244Z]  - Image rabbitmq:3-management-alpine [⣦⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 53.4s
-[2026-12-12T09:53:53.261Z] 
-[2026-12-12T09:53:53.344Z]  - Image rabbitmq:3-management-alpine [⣦⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 53.5s
-[2026-12-12T09:53:53.354Z] 
-[2026-12-12T09:53:53.443Z]  - Image rabbitmq:3-management-alpine [⣶⠀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 53.6s
-[2026-12-12T09:53:53.462Z] 
-[2026-12-12T09:53:53.544Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 53.7s
-[2026-12-12T09:53:53.564Z] 
-[2026-12-12T09:53:53.644Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 53.8s
-[2026-12-12T09:53:53.659Z] 
-[2026-12-12T09:53:53.744Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 53.9s
-[2026-12-12T09:53:53.763Z] 
-[2026-12-12T09:53:53.844Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 54.0s
-[2026-12-12T09:53:53.857Z] 
-[2026-12-12T09:53:53.944Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 54.1s
-[2026-12-12T09:53:54.044Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 54.2s
-[2026-12-12T09:53:54.061Z] 
-[2026-12-12T09:53:54.144Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 54.3s
-[2026-12-12T09:53:54.153Z] 
-[2026-12-12T09:53:54.245Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 54.4s
-[2026-12-12T09:53:54.345Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 54.5s
-[2026-12-12T09:53:54.444Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 54.6s
-[2026-12-12T09:53:54.544Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 54.7s
-[2026-12-12T09:53:54.645Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 54.8s
-[2026-12-12T09:53:54.654Z] 
-[2026-12-12T09:53:54.744Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 54.9s
-[2026-12-12T09:53:54.844Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 55.0s
-[2026-12-12T09:53:54.944Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 55.1s
-[2026-12-12T09:53:54.965Z] 
-[2026-12-12T09:53:55.044Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣷⣿]                 Pulling 55.2s
-[2026-12-12T09:53:55.144Z] [+] up 8/11
- - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 55.3s
-[2026-12-12T09:53:55.159Z] 
-[2026-12-12T09:53:55.244Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 55.4s
-[2026-12-12T09:53:55.344Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 55.5s
-[2026-12-12T09:53:55.358Z] 
-[2026-12-12T09:53:55.444Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 55.6s
-[2026-12-12T09:53:55.465Z] 
-[2026-12-12T09:53:55.544Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 55.7s
-[2026-12-12T09:53:55.558Z] 
-[2026-12-12T09:53:55.644Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 55.8s
-[2026-12-12T09:53:55.745Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 55.9s
-[2026-12-12T09:53:55.845Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 56.0s
-[2026-12-12T09:53:55.945Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 56.1s
-[2026-12-12T09:53:56.044Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 56.2s
-[2026-12-12T09:53:56.144Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 56.3s
-[2026-12-12T09:53:56.161Z] 
-[2026-12-12T09:53:56.244Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 56.4s
-[2026-12-12T09:53:56.254Z] 
-[2026-12-12T09:53:56.344Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 56.5s
-[2026-12-12T09:53:56.362Z] 
-[2026-12-12T09:53:56.444Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 56.6s
-[2026-12-12T09:53:56.453Z] 
-[2026-12-12T09:53:56.544Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 56.7s
-[2026-12-12T09:53:56.561Z] 
-[2026-12-12T09:53:56.645Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 56.8s
-[2026-12-12T09:53:56.744Z]  - Image rabbitmq:3-management-alpine [⣶⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 56.9s
-[2026-12-12T09:53:56.844Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 57.0s
-[2026-12-12T09:53:56.861Z] 
-[2026-12-12T09:53:56.944Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 57.1s
-[2026-12-12T09:53:56.963Z] 
-[2026-12-12T09:53:57.044Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 57.2s
-[2026-12-12T09:53:57.057Z] 
-[2026-12-12T09:53:57.144Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 57.3s
-[2026-12-12T09:53:57.245Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 57.4s
-[2026-12-12T09:53:57.345Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 57.5s
-[2026-12-12T09:53:57.445Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 57.6s
-[2026-12-12T09:53:57.544Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 57.7s
-[2026-12-12T09:53:57.553Z] 
-[2026-12-12T09:53:57.645Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 57.8s
-[2026-12-12T09:53:57.745Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 57.9s
-[2026-12-12T09:53:57.758Z] 
-[2026-12-12T09:53:57.844Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 58.0s
-[2026-12-12T09:53:57.944Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 58.1s
-[2026-12-12T09:53:57.957Z] 
-[2026-12-12T09:53:58.044Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿]                 Pulling 58.2s
-[2026-12-12T09:53:58.067Z] 
-[2026-12-12T09:53:58.144Z] [+] up 8/12
- - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿⣦]                Pulling 58.3s
-[2026-12-12T09:53:58.161Z] 
-[2026-12-12T09:53:58.244Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿⣦]                Pulling 58.4s
-[2026-12-12T09:53:58.253Z] 
-[2026-12-12T09:53:58.344Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿⣦]                Pulling 58.5s
-[2026-12-12T09:53:58.444Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿⣦]                Pulling 58.6s
-[2026-12-12T09:53:58.453Z] 
-[2026-12-12T09:53:58.544Z]  - Image rabbitmq:3-management-alpine [⣷⡀⣿⣿⣿⣿⣿⣿⣿⣿⣦]                Pulling 58.7s
-[2026-12-12T09:53:58.560Z] 
-[2026-12-12T09:53:58.644Z] [+] up 9/12
- - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣦]                Pulling 58.8s
-[2026-12-12T09:53:58.654Z] 
-[2026-12-12T09:53:58.749Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣦]                Pulling 58.9s
-[2026-12-12T09:53:58.761Z] 
-[2026-12-12T09:53:58.846Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿]                Pulling 59.0s
-[2026-12-12T09:53:58.868Z] 
-[2026-12-12T09:53:58.944Z] [+] up 10/12
- - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿]                Pulling 59.1s
-[2026-12-12T09:53:58.961Z] 
-[2026-12-12T09:53:59.044Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿]                Pulling 59.2s
-[2026-12-12T09:53:59.144Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿]                Pulling 59.3s
-[2026-12-12T09:53:59.161Z] 
-[2026-12-12T09:53:59.244Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿]                Pulling 59.4s
-[2026-12-12T09:53:59.344Z] [+] up 11/13
- - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 59.5s
-[2026-12-12T09:53:59.361Z] 
-[2026-12-12T09:53:59.445Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 59.6s
-[2026-12-12T09:53:59.453Z] 
-[2026-12-12T09:53:59.545Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 59.7s
-[2026-12-12T09:53:59.561Z] 
-[2026-12-12T09:53:59.644Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 59.8s
-[2026-12-12T09:53:59.653Z] 
-[2026-12-12T09:53:59.744Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 59.9s
-[2026-12-12T09:53:59.764Z] 
-[2026-12-12T09:53:59.844Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 60.0s
-[2026-12-12T09:53:59.856Z] 
-[2026-12-12T09:53:59.945Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 60.1s
-[2026-12-12T09:54:00.045Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 60.2s
-[2026-12-12T09:54:00.057Z] 
-[2026-12-12T09:54:00.144Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 60.3s
-[2026-12-12T09:54:00.165Z] 
-[2026-12-12T09:54:00.244Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 60.4s
-[2026-12-12T09:54:00.257Z] 
-[2026-12-12T09:54:00.345Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 60.5s
-[2026-12-12T09:54:00.366Z] 
-[2026-12-12T09:54:00.444Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 60.6s
-[2026-12-12T09:54:00.460Z] 
-[2026-12-12T09:54:00.544Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 60.7s
-[2026-12-12T09:54:00.568Z] 
-[2026-12-12T09:54:00.645Z]  - Image rabbitmq:3-management-alpine [⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 60.8s
-[2026-12-12T09:54:00.660Z] 
-[2026-12-12T09:54:00.744Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 60.9s
-[2026-12-12T09:54:00.844Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 61.0s
-[2026-12-12T09:54:00.857Z] 
-[2026-12-12T09:54:00.945Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 61.1s
-[2026-12-12T09:54:00.964Z] 
-[2026-12-12T09:54:01.045Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 61.2s
-[2026-12-12T09:54:01.057Z] 
-[2026-12-12T09:54:01.144Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 61.3s
-[2026-12-12T09:54:01.244Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 61.4s
-[2026-12-12T09:54:01.258Z] 
-[2026-12-12T09:54:01.344Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 61.5s
-[2026-12-12T09:54:01.366Z] 
-[2026-12-12T09:54:01.445Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 61.6s
-[2026-12-12T09:54:01.459Z] 
-[2026-12-12T09:54:01.545Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 61.7s
-[2026-12-12T09:54:01.567Z] 
-[2026-12-12T09:54:01.644Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 61.8s
-[2026-12-12T09:54:01.660Z] 
-[2026-12-12T09:54:01.745Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 61.9s
-[2026-12-12T09:54:01.844Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 62.0s
-[2026-12-12T09:54:01.859Z] 
-[2026-12-12T09:54:01.945Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 62.1s
-[2026-12-12T09:54:01.967Z] 
-[2026-12-12T09:54:02.046Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 62.2s
-[2026-12-12T09:54:02.061Z] 
-[2026-12-12T09:54:02.145Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 62.3s
-[2026-12-12T09:54:02.245Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 62.4s
-[2026-12-12T09:54:02.345Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 62.5s
-[2026-12-12T09:54:02.357Z] 
-[2026-12-12T09:54:02.445Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 62.6s
-[2026-12-12T09:54:02.544Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 62.7s
-[2026-12-12T09:54:02.645Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 62.8s
-[2026-12-12T09:54:02.744Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 62.9s
-[2026-12-12T09:54:02.757Z] 
-[2026-12-12T09:54:02.844Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 63.0s
-[2026-12-12T09:54:02.944Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 63.1s
-[2026-12-12T09:54:03.045Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 63.2s
-[2026-12-12T09:54:03.067Z] 
-[2026-12-12T09:54:03.145Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 63.3s
-[2026-12-12T09:54:03.244Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 63.4s
-[2026-12-12T09:54:03.253Z] 
-[2026-12-12T09:54:03.344Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 63.5s
-[2026-12-12T09:54:03.361Z] 
-[2026-12-12T09:54:03.445Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 63.6s
-[2026-12-12T09:54:03.462Z] 
-[2026-12-12T09:54:03.544Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 63.7s
-[2026-12-12T09:54:03.644Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 63.8s
-[2026-12-12T09:54:03.663Z] 
-[2026-12-12T09:54:03.744Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 63.9s
-[2026-12-12T09:54:03.756Z] 
-[2026-12-12T09:54:03.844Z]  - Image rabbitmq:3-management-alpine [⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 64.0s
-[2026-12-12T09:54:03.945Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 64.1s
-[2026-12-12T09:54:03.964Z] 
-[2026-12-12T09:54:04.044Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 64.2s
-[2026-12-12T09:54:04.058Z] 
-[2026-12-12T09:54:04.144Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 64.3s
-[2026-12-12T09:54:04.165Z] 
-[2026-12-12T09:54:04.245Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 64.4s
-[2026-12-12T09:54:04.344Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 64.5s
-[2026-12-12T09:54:04.362Z] 
-[2026-12-12T09:54:04.444Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 64.6s
-[2026-12-12T09:54:04.453Z] 
-[2026-12-12T09:54:04.544Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 64.7s
-[2026-12-12T09:54:04.562Z] 
-[2026-12-12T09:54:04.644Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 64.8s
-[2026-12-12T09:54:04.664Z] 
-[2026-12-12T09:54:04.744Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 64.9s
-[2026-12-12T09:54:04.757Z] 
-[2026-12-12T09:54:04.844Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 65.0s
-[2026-12-12T09:54:04.865Z] 
-[2026-12-12T09:54:04.945Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 65.1s
-[2026-12-12T09:54:05.045Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 65.2s
-[2026-12-12T09:54:05.068Z] 
-[2026-12-12T09:54:05.144Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 65.3s
-[2026-12-12T09:54:05.160Z] 
-[2026-12-12T09:54:05.244Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 65.4s
-[2026-12-12T09:54:05.253Z] 
-[2026-12-12T09:54:05.345Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 65.5s
-[2026-12-12T09:54:05.362Z] 
-[2026-12-12T09:54:05.445Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 65.6s
-[2026-12-12T09:54:05.453Z] 
-[2026-12-12T09:54:05.544Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 65.7s
-[2026-12-12T09:54:05.644Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 65.8s
-[2026-12-12T09:54:05.655Z] 
-[2026-12-12T09:54:05.744Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 65.9s
-[2026-12-12T09:54:05.763Z] 
-[2026-12-12T09:54:05.844Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 66.0s
-[2026-12-12T09:54:05.856Z] 
-[2026-12-12T09:54:05.945Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 66.1s
-[2026-12-12T09:54:06.044Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 66.2s
-[2026-12-12T09:54:06.053Z] 
-[2026-12-12T09:54:06.144Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 66.3s
-[2026-12-12T09:54:06.160Z] 
-[2026-12-12T09:54:06.244Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 66.4s
-[2026-12-12T09:54:06.345Z]  - Image rabbitmq:3-management-alpine [⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 66.5s
-[2026-12-12T09:54:06.359Z] 
-[2026-12-12T09:54:06.445Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 66.6s
-[2026-12-12T09:54:06.466Z] 
-[2026-12-12T09:54:06.544Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 66.7s
-[2026-12-12T09:54:06.559Z] 
-[2026-12-12T09:54:06.644Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 66.8s
-[2026-12-12T09:54:06.652Z] 
-[2026-12-12T09:54:06.744Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 66.9s
-[2026-12-12T09:54:06.761Z] 
-[2026-12-12T09:54:06.844Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 67.0s
-[2026-12-12T09:54:06.867Z] 
-[2026-12-12T09:54:06.944Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 67.1s
-[2026-12-12T09:54:07.044Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 67.2s
-[2026-12-12T09:54:07.068Z] 
-[2026-12-12T09:54:07.145Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 67.3s
-[2026-12-12T09:54:07.160Z] 
-[2026-12-12T09:54:07.244Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 67.4s
-[2026-12-12T09:54:07.253Z] 
-[2026-12-12T09:54:07.344Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 67.5s
-[2026-12-12T09:54:07.362Z] 
-[2026-12-12T09:54:07.444Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 67.6s
-[2026-12-12T09:54:07.454Z] 
-[2026-12-12T09:54:07.545Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 67.7s
-[2026-12-12T09:54:07.650Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 67.8s
-[2026-12-12T09:54:07.664Z] 
-[2026-12-12T09:54:07.744Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 67.9s
-[2026-12-12T09:54:07.757Z] 
-[2026-12-12T09:54:07.844Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 68.0s
-[2026-12-12T09:54:07.866Z] 
-[2026-12-12T09:54:07.944Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 68.1s
-[2026-12-12T09:54:07.958Z] 
-[2026-12-12T09:54:08.045Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 68.2s
-[2026-12-12T09:54:08.067Z] 
-[2026-12-12T09:54:08.145Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 68.3s
-[2026-12-12T09:54:08.244Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 68.4s
-[2026-12-12T09:54:08.344Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 68.5s
-[2026-12-12T09:54:08.362Z] 
-[2026-12-12T09:54:08.444Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 68.6s
-[2026-12-12T09:54:08.457Z] 
-[2026-12-12T09:54:08.544Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 68.7s
-[2026-12-12T09:54:08.565Z] 
-[2026-12-12T09:54:08.644Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 68.8s
-[2026-12-12T09:54:08.659Z] 
-[2026-12-12T09:54:08.744Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 68.9s
-[2026-12-12T09:54:08.767Z] 
-[2026-12-12T09:54:08.844Z]  - Image rabbitmq:3-management-alpine [⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 69.0s
-[2026-12-12T09:54:08.853Z] 
-[2026-12-12T09:54:08.944Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 69.1s
-[2026-12-12T09:54:08.953Z] 
-[2026-12-12T09:54:09.044Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 69.2s
-[2026-12-12T09:54:09.062Z] 
-[2026-12-12T09:54:09.144Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 69.3s
-[2026-12-12T09:54:09.154Z] 
-[2026-12-12T09:54:09.244Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 69.4s
-[2026-12-12T09:54:09.262Z] 
-[2026-12-12T09:54:09.344Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 69.5s
-[2026-12-12T09:54:09.355Z] 
-[2026-12-12T09:54:09.445Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 69.6s
-[2026-12-12T09:54:09.462Z] 
-[2026-12-12T09:54:09.544Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 69.7s
-[2026-12-12T09:54:09.553Z] 
-[2026-12-12T09:54:09.644Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 69.8s
-[2026-12-12T09:54:09.660Z] 
-[2026-12-12T09:54:09.744Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 69.9s
-[2026-12-12T09:54:09.754Z] 
-[2026-12-12T09:54:09.845Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 70.0s
-[2026-12-12T09:54:09.863Z] 
-[2026-12-12T09:54:09.945Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 70.1s
-[2026-12-12T09:54:09.958Z] 
-[2026-12-12T09:54:10.045Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 70.2s
-[2026-12-12T09:54:10.068Z] 
-[2026-12-12T09:54:10.145Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 70.3s
-[2026-12-12T09:54:10.161Z] 
-[2026-12-12T09:54:10.244Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 70.4s
-[2026-12-12T09:54:10.253Z] 
-[2026-12-12T09:54:10.344Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 70.5s
-[2026-12-12T09:54:10.361Z] 
-[2026-12-12T09:54:10.445Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 70.6s
-[2026-12-12T09:54:10.545Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 70.7s
-[2026-12-12T09:54:10.646Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 70.8s
-[2026-12-12T09:54:10.746Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 70.9s
-[2026-12-12T09:54:10.769Z] 
-[2026-12-12T09:54:10.845Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 71.0s
-[2026-12-12T09:54:10.861Z] 
-[2026-12-12T09:54:10.944Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 71.1s
-[2026-12-12T09:54:10.953Z] 
-[2026-12-12T09:54:11.044Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 71.2s
-[2026-12-12T09:54:11.144Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 71.3s
-[2026-12-12T09:54:11.155Z] 
-[2026-12-12T09:54:11.244Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 71.4s
-[2026-12-12T09:54:11.345Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 71.5s
-[2026-12-12T09:54:11.358Z] 
-[2026-12-12T09:54:11.445Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 71.6s
-[2026-12-12T09:54:11.545Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 71.7s
-[2026-12-12T09:54:11.553Z] 
-[2026-12-12T09:54:11.645Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 71.8s
-[2026-12-12T09:54:11.664Z] 
-[2026-12-12T09:54:11.745Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 71.9s
-[2026-12-12T09:54:11.758Z] 
-[2026-12-12T09:54:11.845Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 72.0s
-[2026-12-12T09:54:11.866Z] 
-[2026-12-12T09:54:11.945Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 72.1s
-[2026-12-12T09:54:12.045Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 72.2s
-[2026-12-12T09:54:12.145Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 72.3s
-[2026-12-12T09:54:12.168Z] 
-[2026-12-12T09:54:12.245Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 72.4s
-[2026-12-12T09:54:12.262Z] 
-[2026-12-12T09:54:12.345Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 72.5s
-[2026-12-12T09:54:12.358Z] 
-[2026-12-12T09:54:12.445Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 72.6s
-[2026-12-12T09:54:12.545Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 72.7s
-[2026-12-12T09:54:12.645Z]  - Image rabbitmq:3-management-alpine [⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 72.8s
-[2026-12-12T09:54:12.746Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 72.9s
-[2026-12-12T09:54:12.760Z] 
-[2026-12-12T09:54:12.845Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 73.0s
-[2026-12-12T09:54:12.944Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 73.1s
-[2026-12-12T09:54:12.962Z] 
-[2026-12-12T09:54:13.045Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 73.2s
-[2026-12-12T09:54:13.144Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 73.3s
-[2026-12-12T09:54:13.245Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 73.4s
-[2026-12-12T09:54:13.253Z] 
-[2026-12-12T09:54:13.344Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 73.5s
-[2026-12-12T09:54:13.362Z] 
-[2026-12-12T09:54:13.444Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 73.6s
-[2026-12-12T09:54:13.453Z] 
-[2026-12-12T09:54:13.545Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 73.7s
-[2026-12-12T09:54:13.560Z] 
-[2026-12-12T09:54:13.644Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 73.8s
-[2026-12-12T09:54:13.653Z] 
-[2026-12-12T09:54:13.745Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 73.9s
-[2026-12-12T09:54:13.760Z] 
-[2026-12-12T09:54:13.845Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 74.0s
-[2026-12-12T09:54:13.945Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 74.1s
-[2026-12-12T09:54:14.044Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 74.2s
-[2026-12-12T09:54:14.058Z] 
-[2026-12-12T09:54:14.145Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 74.3s
-[2026-12-12T09:54:14.168Z] 
-[2026-12-12T09:54:14.245Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 74.4s
-[2026-12-12T09:54:14.345Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 74.5s
-[2026-12-12T09:54:14.357Z] 
-[2026-12-12T09:54:14.445Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 74.6s
-[2026-12-12T09:54:14.545Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 74.7s
-[2026-12-12T09:54:14.645Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 74.8s
-[2026-12-12T09:54:14.745Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 74.9s
-[2026-12-12T09:54:14.845Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 75.0s
-[2026-12-12T09:54:14.945Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 75.1s
-[2026-12-12T09:54:15.045Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 75.2s
-[2026-12-12T09:54:15.061Z] 
-[2026-12-12T09:54:15.145Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 75.3s
-[2026-12-12T09:54:15.155Z] 
-[2026-12-12T09:54:15.245Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 75.4s
-[2026-12-12T09:54:15.345Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 75.5s
-[2026-12-12T09:54:15.445Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 75.6s
-[2026-12-12T09:54:15.468Z] 
-[2026-12-12T09:54:15.544Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 75.7s
-[2026-12-12T09:54:15.560Z] 
-[2026-12-12T09:54:15.645Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 75.8s
-[2026-12-12T09:54:15.744Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 75.9s
-[2026-12-12T09:54:15.763Z] 
-[2026-12-12T09:54:15.845Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 76.0s
-[2026-12-12T09:54:15.945Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 76.1s
-[2026-12-12T09:54:16.045Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 76.2s
-[2026-12-12T09:54:16.057Z] 
-[2026-12-12T09:54:16.145Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 76.3s
-[2026-12-12T09:54:16.168Z] 
-[2026-12-12T09:54:16.245Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 76.4s
-[2026-12-12T09:54:16.263Z] 
-[2026-12-12T09:54:16.345Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 76.5s
-[2026-12-12T09:54:16.444Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 76.6s
-[2026-12-12T09:54:16.462Z] 
-[2026-12-12T09:54:16.544Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 76.7s
-[2026-12-12T09:54:16.553Z] 
-[2026-12-12T09:54:16.645Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 76.8s
-[2026-12-12T09:54:16.663Z] 
-[2026-12-12T09:54:16.744Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 76.9s
-[2026-12-12T09:54:16.756Z] 
-[2026-12-12T09:54:16.844Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 77.0s
-[2026-12-12T09:54:16.864Z] 
-[2026-12-12T09:54:16.945Z]  - Image rabbitmq:3-management-alpine [⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 77.1s
-[2026-12-12T09:54:17.045Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 77.2s
-[2026-12-12T09:54:17.066Z] 
-[2026-12-12T09:54:17.145Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 77.3s
-[2026-12-12T09:54:17.161Z] 
-[2026-12-12T09:54:17.244Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 77.4s
-[2026-12-12T09:54:17.253Z] 
-[2026-12-12T09:54:17.344Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 77.5s
-[2026-12-12T09:54:17.362Z] 
-[2026-12-12T09:54:17.444Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 77.6s
-[2026-12-12T09:54:17.455Z] 
-[2026-12-12T09:54:17.544Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 77.7s
-[2026-12-12T09:54:17.563Z] 
-[2026-12-12T09:54:17.644Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 77.8s
-[2026-12-12T09:54:17.656Z] 
-[2026-12-12T09:54:17.744Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 77.9s
-[2026-12-12T09:54:17.764Z] 
-[2026-12-12T09:54:17.844Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 78.0s
-[2026-12-12T09:54:17.857Z] 
-[2026-12-12T09:54:17.945Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 78.1s
-[2026-12-12T09:54:18.044Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 78.2s
-[2026-12-12T09:54:18.059Z] 
-[2026-12-12T09:54:18.144Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 78.3s
-[2026-12-12T09:54:18.154Z] 
-[2026-12-12T09:54:18.245Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 78.4s
-[2026-12-12T09:54:18.345Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 78.5s
-[2026-12-12T09:54:18.355Z] 
-[2026-12-12T09:54:18.444Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 78.6s
-[2026-12-12T09:54:18.462Z] 
-[2026-12-12T09:54:18.545Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 78.7s
-[2026-12-12T09:54:18.645Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 78.8s
-[2026-12-12T09:54:18.664Z] 
-[2026-12-12T09:54:18.745Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 78.9s
-[2026-12-12T09:54:18.761Z] 
-[2026-12-12T09:54:18.844Z]  - Image rabbitmq:3-management-alpine [⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 79.0s
-[2026-12-12T09:54:18.855Z] 
-[2026-12-12T09:54:18.944Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 79.1s
-[2026-12-12T09:54:18.965Z] 
-[2026-12-12T09:54:19.044Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 79.2s
-[2026-12-12T09:54:19.058Z] 
-[2026-12-12T09:54:19.144Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 79.3s
-[2026-12-12T09:54:19.153Z] 
-[2026-12-12T09:54:19.244Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 79.4s
-[2026-12-12T09:54:19.263Z] 
-[2026-12-12T09:54:19.344Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 79.5s
-[2026-12-12T09:54:19.367Z] 
-[2026-12-12T09:54:19.444Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 79.6s
-[2026-12-12T09:54:19.462Z] 
-[2026-12-12T09:54:19.544Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 79.7s
-[2026-12-12T09:54:19.556Z] 
-[2026-12-12T09:54:19.644Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 79.8s
-[2026-12-12T09:54:19.664Z] 
-[2026-12-12T09:54:19.744Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 79.9s
-[2026-12-12T09:54:19.844Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 80.0s
-[2026-12-12T09:54:19.863Z] 
-[2026-12-12T09:54:19.944Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 80.1s
-[2026-12-12T09:54:20.044Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 80.2s
-[2026-12-12T09:54:20.052Z] 
-[2026-12-12T09:54:20.144Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 80.3s
-[2026-12-12T09:54:20.244Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 80.4s
-[2026-12-12T09:54:20.257Z] 
-[2026-12-12T09:54:20.344Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 80.5s
-[2026-12-12T09:54:20.368Z] 
-[2026-12-12T09:54:20.444Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 80.6s
-[2026-12-12T09:54:20.463Z] 
-[2026-12-12T09:54:20.544Z] [+] up 12/13
- - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 80.7s
-[2026-12-12T09:54:20.558Z] 
-[2026-12-12T09:54:20.644Z] [+] up 11/13
- - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 80.8s
-[2026-12-12T09:54:20.668Z] 
-[2026-12-12T09:54:20.744Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 80.9s
-[2026-12-12T09:54:20.763Z] 
-[2026-12-12T09:54:20.844Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 81.0s
-[2026-12-12T09:54:20.853Z] 
-[2026-12-12T09:54:20.944Z]  - Image rabbitmq:3-management-alpine [⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿]               Pulling 81.1s
-[2026-12-12T09:54:20.963Z] 
-[2026-12-12T09:54:21.044Z] [+] up 13/13
- ✔ Image rabbitmq:3-management-alpine Pulled81.1s
-[2026-12-12T09:54:21.057Z] 
-[2026-12-12T09:54:21.344Z] [+] up 13/14 - Container SanteSysBroker           Creating0.1s
-[2026-12-12T09:54:21.356Z] 
-[2026-12-12T09:54:21.444Z]  - Container SanteSysBroker           Creating0.2s
-[2026-12-12T09:54:21.466Z] 
-[2026-12-12T09:54:21.544Z]  - Container SanteSysBroker           Creating0.3s
-[2026-12-12T09:54:21.560Z] 
-[2026-12-12T09:54:21.644Z] [+] up 13/18 - Container SanteSysBroker           Starting0.4s
- - Container BackendJavaMf            Starting0.1s
- - Container BackendHttp              Starting0.1s
- - Container BackendPhpMf             Starting0.1s
- - Container BackendPython            Starting0.1s
-[2026-12-12T09:54:21.653Z] 
-[2026-12-12T09:54:21.744Z]  - Container SanteSysBroker           Starting0.5s
- - Container BackendJavaMf            Starting0.2s
- - Container BackendHttp              Starting0.2s
- - Container BackendPhpMf             Starting0.2s
- - Container BackendPython            Starting0.2s
-[2026-12-12T09:54:21.764Z] 
-[2026-12-12T09:54:21.845Z]  - Container SanteSysBroker           Starting0.6s
- - Container BackendJavaMf            Starting0.3s
- - Container BackendHttp              Starting0.3s
- - Container BackendPhpMf             Starting0.3s
- - Container BackendPython            Starting0.3s
-[2026-12-12T09:54:21.859Z] 
-[2026-12-12T09:54:21.944Z]  - Container SanteSysBroker           Starting0.7s
- - Container BackendJavaMf            Starting0.4s
- - Container BackendHttp              Starting0.4s
- - Container BackendPhpMf             Starting0.4s
- - Container BackendPython            Starting0.4s
-[2026-12-12T09:54:21.953Z] 
-[2026-12-12T09:54:22.044Z]  - Container SanteSysBroker           Starting0.8s
- - Container BackendJavaMf            Starting0.5s
- - Container BackendHttp              Starting0.5s
- - Container BackendPhpMf             Starting0.5s
- - Container BackendPython            Starting0.5s
-[2026-12-12T09:54:22.065Z] 
-[2026-12-12T09:54:22.144Z]  - Container SanteSysBroker           Starting0.9s
- - Container BackendJavaMf            Starting0.6s
- - Container BackendHttp              Starting0.6s
- - Container BackendPhpMf             Starting0.6s
- - Container BackendPython            Starting0.6s
-[2026-12-12T09:54:22.159Z] 
-[2026-12-12T09:54:22.245Z] [+] up 14/18 ✔ Container SanteSysBrokerStarted1.0s
- - Container BackendJavaMf            Starting0.7s
- - Container BackendHttp              Starting0.7s
- - Container BackendPhpMf             Starting0.7s
- - Container BackendPython            Starting0.7s
-[2026-12-12T09:54:22.299Z] [+] up 18/18 ✘ Container BackendJavaMfError response from daemon: canno...  0.7s
- ✘ Container BackendHttpinterrupted by the failure of Con...  0.7s
- ✘ Container BackendPhpMfinterrupted by the failure of Con...  0.7s
- ✘ Container BackendPythoninterrupted by the failure of Con...  0.7s
-[2026-12-12T09:54:22.314Z] Error response from daemon: cannot access path /var/lib/docker/volumes/extension/_data/java: lstat /var/lib/docker/volumes/extension/_data/java: no such file or directory
-[2026-12-12T09:54:22.539Z] 
+[2026-12-12T10:52:47.250Z] Stop (1502 ms): Run: docker compose --project-name patient -f c:\Toky\webdynamique\Patient\docker-compose.yml build
+[2026-12-12T10:52:47.280Z] Docker Compose override file for creating container:
+services:
+  'BackendJavaMf':
+    entrypoint: ["/bin/sh", "-c", "echo Container started\n
+trap \"exit 0\" 15\n
+\n
+exec \"$$@\"\n
+while sleep 1 & wait $$!; do :; done", "-"]
+    command: []
+    labels:
+      - 'devcontainer.local_folder=c:\Toky\webdynamique\Patient'
+      - 'devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json'
+      - 'devcontainer.metadata=[{"customizations":{"vscode":{"settings":{"java.configuration.updateBuildConfiguration":"automatic","java.import.maven.enabled":true,"java.project.referencedLibraries":["src/main/webapp/WEB-INF/lib/*.jar","WEB-INF/lib/*.jar"],"java.jdt.ls.vmargs":"-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx2G -Xms100m -Xlog:disable","files.watcherExclude":{".git/objects/**":true,".git/subtree-cache/**":true,".hg/store/**":true,"*/.git/objects/**":true,"*/.git/subtree-cache/**":true,"*/.hg/store/**":true},"search.exclude":{"**/node_modules":true,"**/bower_components":true,"**/*.code-search":true,"**/target/**":true}},"extensions":[]}},"overrideCommand":true}]'
+    volumes:
+      - vscode:/vscode
+volumes:
+  
+  vscode:
+    external: true
+[2026-12-12T10:52:47.280Z] Writing docker-compose.devcontainer.containerFeatures-1797072767280-1e90411c-c7bb-4775-8f30-c1d220a49595.yml to c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data\docker-compose
+[2026-12-12T10:52:47.283Z] Start: Run: docker compose --project-name patient -f c:\Toky\webdynamique\Patient\docker-compose.yml -f c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data\docker-compose\docker-compose.devcontainer.containerFeatures-1797072767280-1e90411c-c7bb-4775-8f30-c1d220a49595.yml up -d
+[2026-12-12T10:52:47.426Z] 
+[2026-12-12T10:52:48.018Z] [+] up 0/5
+- Container SanteSysBroker Creating0.0s
+- Container BackendJavaMf  Creating0.0s
+- Container BackendHttp    Creating0.0s
+- Container BackendPhpMf   Creating0.0s
+- Container BackendPython  Creating0.0s
+]0;C:\Users\admin\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe
+[2026-12-12T10:52:48.037Z] 
+[2026-12-12T10:52:48.120Z] [+] up 2/5
+ - Container SanteSysBroker Creating0.1s
+ ✔ Container BackendJavaMf  Created0.1s
+ - Container BackendHttp    Creating0.1s
+ - Container BackendPhpMf   Creating0.1s
+ ✔ Container BackendPython  Created0.1s
+[2026-12-12T10:52:48.140Z] 
+[2026-12-12T10:52:48.218Z] [+] up 0/5
+ - Container SanteSysBroker Starting0.2s
+ - Container BackendJavaMf  Starting0.2s
+ - Container BackendHttp    Starting0.2s
+ - Container BackendPhpMf   Starting0.2s
+ - Container BackendPython  Starting0.2s
+[2026-12-12T10:52:48.241Z] 
+[2026-12-12T10:52:48.319Z]  - Container SanteSysBroker Starting0.3s
+ - Container BackendJavaMf  Starting0.3s
+ - Container BackendHttp    Starting0.3s
+ - Container BackendPhpMf   Starting0.3s
+ - Container BackendPython  Starting0.3s
+[2026-12-12T10:52:48.334Z] 
+[2026-12-12T10:52:48.419Z]  - Container SanteSysBroker Starting0.4s
+ - Container BackendJavaMf  Starting0.4s
+ - Container BackendHttp    Starting0.4s
+ - Container BackendPhpMf   Starting0.4s
+ - Container BackendPython  Starting0.4s
+[2026-12-12T10:52:48.440Z] 
+[2026-12-12T10:52:48.519Z]  - Container SanteSysBroker Starting0.5s
+ - Container BackendJavaMf  Starting0.5s
+ - Container BackendHttp    Starting0.5s
+ - Container BackendPhpMf   Starting0.5s
+ - Container BackendPython  Starting0.5s
+[2026-12-12T10:52:48.542Z] 
+[2026-12-12T10:52:48.619Z] [+] up 1/5
+ ✔ Container SanteSysBroker Started0.6s
+ - Container BackendJavaMf  Starting0.6s
+ - Container BackendHttp    Starting0.6s
+ - Container BackendPhpMf   Starting0.6s
+ - Container BackendPython  Starting0.6s
+[2026-12-12T10:52:48.643Z] 
+[2026-12-12T10:52:48.718Z]  - Container BackendJavaMf  Starting0.7s
+ - Container BackendHttp    Starting0.7s
+ - Container BackendPhpMf   Starting0.7s
+ - Container BackendPython  Starting0.7s
+[2026-12-12T10:52:48.728Z] 
+[2026-12-12T10:52:48.818Z]  - Container BackendJavaMf  Starting0.8s
+ - Container BackendHttp    Starting0.8s
+ - Container BackendPhpMf   Starting0.8s
+ - Container BackendPython  Starting0.8s
+[2026-12-12T10:52:48.828Z] 
+[2026-12-12T10:52:48.904Z] Stop (3653 ms): Run: docker events --format {{json .}} --filter event=start
+[2026-12-12T10:52:48.918Z] [+] up 2/5 ✔ Container BackendJavaMf  Started0.9s
+ - Container BackendHttp    Starting0.9s
+ - Container BackendPhpMf   Starting0.9s
+ - Container BackendPython  Starting0.9s
+[2026-12-12T10:52:48.928Z] 
+[2026-12-12T10:52:49.018Z]  - Container BackendHttp    Starting1.0s
+ - Container BackendPhpMf   Starting1.0s
+ - Container BackendPython  Starting1.0s
+[2026-12-12T10:52:49.030Z] 
+[2026-12-12T10:52:49.118Z]  - Container BackendHttp    Starting1.1s
+ - Container BackendPhpMf   Starting1.1s
+ - Container BackendPython  Starting1.1s
+[2026-12-12T10:52:49.141Z] 
+[2026-12-12T10:52:49.219Z]  - Container BackendHttp    Starting1.2s
+ - Container BackendPhpMf   Starting1.2s
+ - Container BackendPython  Starting1.2s
+[2026-12-12T10:52:49.242Z] 
+[2026-12-12T10:52:49.319Z] [+] up 3/5 - Container BackendHttp    Starting1.3s
+ - Container BackendPhpMf   Starting1.3s
+ ✔ Container BackendPython  Started1.3s
+[2026-12-12T10:52:49.335Z] 
+[2026-12-12T10:52:49.419Z]  - Container BackendHttp    Starting1.4s
+ - Container BackendPhpMf   Starting1.4s
+[2026-12-12T10:52:49.441Z] 
+[2026-12-12T10:52:49.519Z]  - Container BackendHttp    Starting1.5s
+ - Container BackendPhpMf   Starting1.5s
+[2026-12-12T10:52:49.528Z] 
+[2026-12-12T10:52:49.618Z]  - Container BackendHttp    Starting1.6s
+ - Container BackendPhpMf   Starting1.6s
+[2026-12-12T10:52:49.639Z] 
+[2026-12-12T10:52:49.718Z]  - Container BackendHttp    Starting1.7s
+ - Container BackendPhpMf   Starting1.7s
+[2026-12-12T10:52:49.741Z] 
+[2026-12-12T10:52:49.799Z] [+] up 5/5 ✘ Container BackendHttp    interrupted by the failure of Container BackendPhpMf1.8s
+ ✘ Container BackendPhpMf   Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint Backe... 1.8s
+[2026-12-12T10:52:49.811Z] Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint BackendPhpMf (99cf45a68cf2a8a28bec0b135430f7bdfad9359ae2913452ed5356d5115b1582): Bind for 0.0.0.0:8081 failed: port is already allocated
+[2026-12-12T10:52:49.965Z] 
 What's next:
-[2026-12-12T09:54:22.548Z]     Debug this Compose error with Gordon → docker ai "help me fix this compose error"
-[2026-12-12T09:54:23.548Z] Stop (84099 ms): Run: docker compose --project-name patient -f c:\Toky\webdynamique\Patient\docker-compose.yml -f c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data\docker-compose\docker-compose.devcontainer.containerFeatures-1796218760511-438505f1-c13c-4aa2-a77b-a5ca5f740c20.yml up -d --no-recreate
-[2026-12-12T09:54:23.572Z] Error: Command failed: docker compose --project-name patient -f c:\Toky\webdynamique\Patient\docker-compose.yml -f c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data\docker-compose\docker-compose.devcontainer.containerFeatures-1796218760511-438505f1-c13c-4aa2-a77b-a5ca5f740c20.yml up -d --no-recreate
-[2026-12-12T09:54:23.573Z]     at _5 (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:452:3345)
-[2026-12-12T09:54:23.573Z]     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
-[2026-12-12T09:54:23.573Z]     at async x5 (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:432:4058)
-[2026-12-12T09:54:23.573Z]     at async sU (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:506:4884)
-[2026-12-12T09:54:23.574Z]     at async HA (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:506:5830)
-[2026-12-12T09:54:23.574Z]     at async JH (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:687:235)
-[2026-12-12T09:54:23.575Z]     at async QH (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:686:16707)
-[2026-12-12T09:54:23.575Z]     at async c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:506:1917
-[2026-12-12T09:54:23.584Z] Stop (86469 ms): Run: C:\Program Files\Microsoft VS Code\Code.exe c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-4e0b2a58-ed1a-4122-b513-c0976a21da1b1797069165866 --workspace-folder c:\Toky\webdynamique\Patient --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=c:\Toky\webdynamique\Patient --id-label devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --log-level debug --log-format json --config c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --include-configuration --include-merged-configuration
-[2026-12-12T09:54:23.585Z] Exit code 1
-[2026-12-12T09:54:23.597Z] Command failed: C:\Program Files\Microsoft VS Code\Code.exe c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-4e0b2a58-ed1a-4122-b513-c0976a21da1b1797069165866 --workspace-folder c:\Toky\webdynamique\Patient --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=c:\Toky\webdynamique\Patient --id-label devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --log-level debug --log-format json --config c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --include-configuration --include-merged-configuration
-[2026-12-12T09:54:23.597Z] Exit code 1
+[2026-12-12T10:52:49.979Z]     Debug this Compose error with Gordon → docker ai "help me fix this compose error"
+[2026-12-12T10:52:50.993Z] Stop (3710 ms): Run: docker compose --project-name patient -f c:\Toky\webdynamique\Patient\docker-compose.yml -f c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data\docker-compose\docker-compose.devcontainer.containerFeatures-1797072767280-1e90411c-c7bb-4775-8f30-c1d220a49595.yml up -d
+[2026-12-12T10:52:51.014Z] Error: Command failed: docker compose --project-name patient -f c:\Toky\webdynamique\Patient\docker-compose.yml -f c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data\docker-compose\docker-compose.devcontainer.containerFeatures-1797072767280-1e90411c-c7bb-4775-8f30-c1d220a49595.yml up -d
+[2026-12-12T10:52:51.015Z]     at _5 (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:452:3345)
+[2026-12-12T10:52:51.015Z]     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[2026-12-12T10:52:51.015Z]     at async x5 (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:432:4058)
+[2026-12-12T10:52:51.015Z]     at async sU (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:506:4884)
+[2026-12-12T10:52:51.015Z]     at async HA (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:506:5830)
+[2026-12-12T10:52:51.015Z]     at async JH (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:687:235)
+[2026-12-12T10:52:51.016Z]     at async QH (c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:686:16707)
+[2026-12-12T10:52:51.016Z]     at async c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js:506:1917
+[2026-12-12T10:52:51.042Z] Stop (7208 ms): Run: C:\Program Files\Microsoft VS Code\Code.exe c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-77cb4c42-b1a3-421a-bc92-1036105885331797072751745 --workspace-folder c:\Toky\webdynamique\Patient --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=c:\Toky\webdynamique\Patient --id-label devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --log-level debug --log-format json --config c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 168 --terminal-rows 18 --include-configuration --include-merged-configuration
+[2026-12-12T10:52:51.043Z] Exit code 1
+[2026-12-12T10:52:51.056Z] Command failed: C:\Program Files\Microsoft VS Code\Code.exe c:\Users\admin\.vscode\extensions\ms-vscode-remote.remote-containers-0.489.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\admin\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-77cb4c42-b1a3-421a-bc92-1036105885331797072751745 --workspace-folder c:\Toky\webdynamique\Patient --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=c:\Toky\webdynamique\Patient --id-label devcontainer.config_file=c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --log-level debug --log-format json --config c:\Toky\webdynamique\Patient\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 168 --terminal-rows 18 --include-configuration --include-merged-configuration
+[2026-12-12T10:52:51.057Z] Exit code 1

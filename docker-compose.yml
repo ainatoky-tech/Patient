@@ -3,7 +3,7 @@ services:
     image: javasimple:1.0
     container_name: BackendJavaMf # nom du conteneur utilisateur des ressources du conteneur principale
     ports:
-      - "8081:8080" #utilisation du port 8081 pour éviter le conflit de port
+      - "8080:8080" #utilisation du port 8080 pour éviter le conflit de port
     networks:
       - dev-network 
     volumes:
