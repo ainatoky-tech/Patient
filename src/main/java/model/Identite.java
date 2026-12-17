@@ -2,18 +2,20 @@ package model;
 
 public class Identite {
     private Integer id;
-    private String nom,prenom,adresse;
+    private String nom;
+    private String prenom;
     private Integer age;
-    private Genre id_genre;
+    private String adresse;
+    private Genre genre;
     public Identite() {
     }
-    public Identite(Integer id, String nom, String prenom, String adresse, Integer age, Genre id_genre) {
+    public Identite(Integer id, String nom, String prenom, Integer age, String adresse, Genre genre) {
         this.id = id;
         this.nom = nom;
         this.prenom = prenom;
-        this.adresse = adresse;
         this.age = age;
-        this.id_genre = id_genre;
+        this.adresse = adresse;
+        this.genre = genre;
     }
     public Integer getId() {
         return id;
@@ -33,23 +35,23 @@ public class Identite {
     public void setPrenom(String prenom) {
         this.prenom = prenom;
     }
-    public String getAdresse() {
-        return adresse;
-    }
-    public void setAdresse(String adresse) {
-        this.adresse = adresse;
-    }
     public Integer getAge() {
         return age;
     }
     public void setAge(Integer age) {
         this.age = age;
     }
-    public Genre getId_genre() {
-        return id_genre;
+    public String getAdresse() {
+        return adresse;
     }
-    public void setId_genre(Genre id_genre) {
-        this.id_genre = id_genre;
+    public void setAdresse(String adresse) {
+        this.adresse = adresse;
+    }
+    public Genre getGenre() {
+        return genre;
+    }
+    public void setGenre(Genre genre) {
+        this.genre = genre;
     }
     
 }

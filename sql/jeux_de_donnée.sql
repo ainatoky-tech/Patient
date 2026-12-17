@@ -2,7 +2,7 @@
 INSERT INTO genre (titre) VALUES ('Homme'), ('Femme');
 
 -- 2. Alimentation des Rôles
-INSERT INTO roles (titre) VALUES ('Médecin'), ('Patient'), ('Anonyme');
+INSERT INTO roles (titre) VALUES ('Médecin'), ('Anonyme');
 
 -- 3. Alimentation des Symptômes
 INSERT INTO symptome (libelle) VALUES ('Fièvre'), ('Toux Sèche'), ('Maux de tête'), ('Courbatures');

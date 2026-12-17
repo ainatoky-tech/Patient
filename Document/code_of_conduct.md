@@ -21,7 +21,7 @@ Gerer les patients
 - CRUD patient
 - Gestion des roles (medecin, patient, anonyme)
 - Fabriquer un modele de classification pour deduire la maladie a partir des symptomes et parametres (tension, temperature, genre homme/femme, age).
-- lors de l'insertion de patient il enverra un message contenant l'id du client nouvellement créer dans le message blocker , il sera insérer dans la queue pour générer le qrcode
+- lors de l'insertion de patient il enverra un message contenant l'id du client nouvellement créer dans le message brocker , il sera insérer dans la queue pour générer le qrcode
 
 ## Technologies
 - Notre framework fait maison
@@ -53,14 +53,14 @@ NB: utilisé le même principe pour la photo du patient ainsi que son dossier
 ## Sprint 3 :
 couplé génération de qrcode , son enregistrement dans le cdn et la  sauvegarde de patient 
 créer un programme qui génère un qrcode  
-il y a une question de message blocker(interface à faire aussi)   
+il y a une question de message brocker(interface à faire aussi)   
 il y a 2 programmes qui discute avec lui producer et consumer (le producer est le programme autonome qui génère le qrcode et le consumer est le programme java qui va chercher le qrcode pour l'afficher sur la fiche du patient)  
 La question de queue est de savoir comment le producer va envoyer le qrcode au consumer (le consumer va chercher le qrcode dans le cdn et l'affiche sur la fiche du patient)  
 Le consumer demande la queue au producer et le producer lui envoie le qrcode (le producer va générer le qrcode et l'enregistrer dans le cdn et le consumer va chercher le qrcode dans le cdn et l'affiche sur la fiche du patient)   
 
 **Consumer:** un programme en standalone , si un message arrive dans la queue, il va chercher le qrcode dans le cdn et l'affiche sur la fiche du patient et génère le qrcode et l'enregistre dans le cdn.  
 
-faire un standalone qui consume le message blocker
+faire un standalone qui consume le message brocker
 
 le consumer doit toujours demander s'il y a un nouvel arrivage de message dans la queue 
 
@@ -78,5 +78,8 @@ une ordonnance -> plusieur medicament
 Rappel le lien url qui appelle une page php dans qrcode appelle une api(attention l'api est en java) et dans cette api permettre de consulter les listes de consultation par patient 
 l'affichage du qrcode metter le dans le fiche patient .java et le qrcode on lui donne le qrcode pour permettre de consulter la page php dans le tel  
 le api en java renvoie un json sur l'id concerné du patient  
+
+
+
 ## Deadline
 Jusqu'a fin S6

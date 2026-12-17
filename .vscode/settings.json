@@ -1,0 +1,20 @@
+{
+    "java.compile.nullAnalysis.mode": "disabled",
+    "java.project.sourcePaths": [
+        "src/main/java"
+    ],
+    "java.project.referencedLibraries": [
+        "src/main/webapp/WEB-INF/lib/jbcrypt-0.4.jar",
+        "/app/src/main/webapp/WEB-INF/lib/ojdbc6.jar",
+        "/app/src/main/webapp/WEB-INF/lib/commons-logging-1.2.jar",
+        "/app/src/main/webapp/WEB-INF/lib/spring-core-7.0.0-M8.jar",
+        "/app/src/main/webapp/WEB-INF/lib/spring-aop-5.3.18.jar",
+        "/app/src/main/webapp/WEB-INF/lib/mysql-connector-j-9.4.0.jar",
+        "/app/src/main/webapp/WEB-INF/lib/spring-expression-7.0.0-M8.jar",
+        "/app/src/main/webapp/WEB-INF/lib/mon-framework.jar",
+        "/app/src/main/webapp/WEB-INF/lib/spring-beans-7.0.0-M8.jar",
+        "/app/src/main/webapp/WEB-INF/lib/postgresql-42.7.15.jar",
+        "/app/src/main/webapp/WEB-INF/lib/jbcrypt-0.4-javadoc.jar",
+        "/app/src/main/webapp/WEB-INF/lib/spring-context-7.0.0-M8.jar"
+    ]
+}

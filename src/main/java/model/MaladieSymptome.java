@@ -1,29 +1,22 @@
 package model;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class MaladieSymptome {
-    private Integer id_ms;
-    private Maladie id_maladie;
-    private List<Symptome> symptomes;
+    private Maladie maladie;         // Mappe id_maladie
+    private List<Symptome> symptomes = new ArrayList<>() ; // Regroupe la liste des symptômes associés à cette maladie
     public MaladieSymptome() {
     }
-    public MaladieSymptome(Integer id_ms, Maladie id_maladie, List<Symptome> symptomes) {
-        this.id_ms = id_ms;
-        this.id_maladie = id_maladie;
+    public MaladieSymptome(Maladie maladie, List<Symptome> symptomes) {
+        this.maladie = maladie;
         this.symptomes = symptomes;
     }
-    public Integer getId_ms() {
-        return id_ms;
+    public Maladie getMaladie() {
+        return maladie;
     }
-    public void setId_ms(Integer id_ms) {
-        this.id_ms = id_ms;
-    }
-    public Maladie getId_maladie() {
-        return id_maladie;
-    }
-    public void setId_maladie(Maladie id_maladie) {
-        this.id_maladie = id_maladie;
+    public void setMaladie(Maladie maladie) {
+        this.maladie = maladie;
     }
     public List<Symptome> getSymptomes() {
         return symptomes;
